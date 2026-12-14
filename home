@@ -1,0 +1,1616 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Retouches · Les petites Fivoises</title>
+<meta name="claude:search" content="Page de service d’un atelier de couture consacrée aux retouches : bulles colorées, étapes du rendez-vous et tableaux de prix.">
+<meta name="description" content="Retouches de vêtements à Lille Fives : ourlets, reprises de largeur, changements de fermeture, sur rendez-vous.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Carlito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header" id="header">
+  <div class="wrap header-in">
+    <a class="logo" href="index.html" aria-label="Les petites Fivoises, accueil">
+      <img class="logo-clair" src="img/logo-noir.png" alt="" width="68" height="66">
+      <img class="logo-sombre" src="img/logo-blanc.png" alt="" width="68" height="66">
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <ul><li><a class="lien" href="index.html">Accueil</a></li><li><a class="lien" href="atelier.html">L’atelier</a></li><li class="sous"><button class="lien" aria-expanded="false" aria-haspopup="true" aria-controls="sm-services">Nos services <span class="chevron" aria-hidden="true">▾</span></button><ul class="sous-menu" id="sm-services"><li><a href="retouches.html" aria-current="page">Retouches</a></li><li><a href="reparation.html">Réparation &amp; Bonus Réparation</a></li><li><a href="confection.html">Confection sur mesure</a></li></ul></li><li><a class="lien" href="tarifs.html">Tarifs</a></li><li><a class="lien" href="boutique.html">Boutique</a></li></ul>
+      <a class="btn btn-orange-plein" href="contact.html">Prendre rendez-vous</a>
+      <div class="nav-reseaux">
+        <a href="https://www.facebook.com/lespetitesfivoises/" aria-label="Facebook des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/></svg></a>
+        <a href="https://www.instagram.com/lespetitesfivoises/" aria-label="Instagram des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="hero" aria-label="Photos de l’atelier">
+  <figure><img src="img/jean-zip.jpg" alt="Changement de fermeture éclair sur un jean brodé" data-vitesse="-0.06"></figure>
+  <figure><img src="img/justine-machine.jpg" alt="Justine coud à la machine" data-vitesse="0.06"></figure>
+</section>
+<section class="zone-bulles" aria-labelledby="titre">
+  <div class="wrap" style="position:relative">
+    <img class="perso-intro apparait" src="img/perso-couettes-noir-plein.png" alt="" aria-hidden="true" width="420" height="356" data-vitesse="-0.06">
+    <div class="bulle intro b-moutarde queue-hg apparait">
+      <p class="baseline">Nos services</p>
+      <h1 id="titre">Retouches : le vêtement qui vous va vraiment</h1>
+      <p class="sous-ligne">Ourlets, reprises de largeur, changements de fermeture : ajustés à vous.</p>
+      <div class="actions" style="justify-content:center"><a class="btn btn-plein" href="https://cal.com/lespetitesfivoises" target="_blank" rel="noopener">Prendre rendez-vous</a></div>
+    </div>
+  </div>
+</section>
+<section class="section" style="padding-top:24px" aria-labelledby="t-etapes"><div class="wrap">
+  <div class="intro-texte apparait"><h2 id="t-etapes">Comment ça se passe ?</h2></div>
+  <div class="cartes">
+    <div class="carte apparait"><span class="num">1</span><h3>Je réserve</h3><p>Je prends rendez-vous en ligne, du mercredi au vendredi, entre 10 h et 18 h.</p></div>
+    <div class="carte apparait"><span class="num">2</span><h3>On épingle</h3><p>On regarde le vêtement ensemble et on vous propose un devis clair. Pensez à venir avec vos chaussures !</p></div>
+    <div class="carte apparait"><span class="num">3</span><h3>Je récupère</h3><p>Le travail est fait : je reviens chercher mon vêtement à l’atelier, sur rendez-vous.</p></div>
+  </div>
+</div></section>
+<section class="section" style="padding-top:0" aria-labelledby="t-prix"><div class="wrap">
+  <h2 id="t-prix" class="apparait">Tarifs des retouches</h2>
+  <div class="tarif-bloc apparait"><h3>Ourlets</h3><table class="tarifs-table"><colgroup><col style="width:62%"><col style="width:38%"></colgroup><thead><tr><th scope="col">Prestation</th><th scope="col">Prix</th></tr></thead><tbody><tr><td>Pantalon / short large, fluide, à ourlet invisible, fente, revers</td><td class="prix">à partir de 20 €</td></tr><tr><td>Ourlet de rideau (selon longueur et matière)</td><td class="prix">15 € le mètre piqué</td></tr></tbody></table></div><div class="tarif-bloc apparait"><h3>Reprises de largeur (taille, ceinture)</h3><table class="tarifs-table"><colgroup><col style="width:62%"><col style="width:38%"></colgroup><thead><tr><th scope="col">Prestation</th><th scope="col">Prix</th></tr></thead><tbody><tr><td>Pantalon, jupe, short…</td><td class="prix">à partir de 52,50 €</td></tr></tbody></table></div><div class="tarif-bloc apparait"><h3>Fermetures</h3><table class="tarifs-table"><colgroup><col style="width:58%"><col style="width:24%"><col style="width:18%"></colgroup><thead><tr><th scope="col">Prestation</th><th scope="col">Prix</th><th scope="col">Bonus Réparation</th></tr></thead><tbody><tr><td>Zip de moins de 20 cm</td><td class="prix">à partir de 25 €</td><td class="bonus">− 8 €</td></tr><tr><td>Zip de plus de 20 cm</td><td class="prix">à partir de 30 €</td><td class="bonus">− 15 €</td></tr><tr><td>Zip de manteau</td><td class="prix">à partir de 60 €</td><td class="bonus">− 15 €</td></tr></tbody></table></div><div class="tarif-bloc apparait"><h3>Coutures défaites</h3><table class="tarifs-table"><colgroup><col style="width:58%"><col style="width:24%"><col style="width:18%"></colgroup><thead><tr><th scope="col">Prestation</th><th scope="col">Prix</th><th scope="col">Bonus Réparation</th></tr></thead><tbody><tr><td>Tout vêtement, doublé ou non</td><td class="prix">à partir de 12 €</td><td class="bonus">− 6 €</td></tr></tbody></table></div>
+  <p class="mention">Bonus Réparation : montant déduit directement de votre facture pour les réparations éligibles (dispositif <a href="https://refashion.fr/bonus-reparation">Re_fashion</a>). Tarifs 2025 donnés à titre indicatif : le prix dépend du vêtement et de la matière, il est confirmé à l’atelier.</p>
+</div></section>
+</main>
+<footer class="footer">
+  <span class="footer-anneau" aria-hidden="true" data-vitesse="-0.08"></span>
+  <div class="wrap">
+    <div class="footer-in">
+      <div class="footer-marque">
+        <a class="footer-logo" href="index.html" aria-label="Les petites Fivoises, accueil"><img src="img/logo-noir.png" alt="" width="160" height="155" loading="lazy"></a>
+        <p>Retouche, réparation et confection sur mesure, à Fives, Lille.</p>
+      </div>
+      <nav aria-label="Plan du site"><h3>Navigation</h3><ul><li><a href="index.html">Accueil</a></li><li><a href="atelier.html">L’atelier</a></li><li><a href="tarifs.html">Tarifs</a></li><li><a href="boutique.html">Boutique</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+      <nav aria-label="Nos services"><h3>Nos services</h3><ul><li><a href="retouches.html">Retouches</a></li><li><a href="reparation.html">Réparation &amp; Bonus Réparation</a></li><li><a href="confection.html">Confection sur mesure</a></li></ul></nav>
+      <div>
+        <h3>Contact</h3>
+        <address>
+          <span>19 passage de l’Internationale<br>Bâtiment La Loco, 59800 Lille</span>
+          <span>Sur rendez-vous, du mercredi au vendredi, 10 h – 18 h</span>
+          <a href="mailto:lespetitesfivoises@gmail.com">lespetitesfivoises@gmail.com</a>
+        </address>
+        <div class="reseaux">
+          <a href="https://www.instagram.com/lespetitesfivoises/" aria-label="Instagram des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href="https://www.facebook.com/lespetitesfivoises/" aria-label="Facebook des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bas">
+      <span>© 2026 Les petites Fivoises · Retouche &amp; confection</span>
+      <span><a href="mentions-legales.html">Mentions légales</a> · Création : <a href="https://belletramestudio.com">Belle Trame Studio</a></span>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
+
+/* Les Petites Fivoises — script partagé */
+{
+  const header = document.getElementById('header');
+  const burger = document.getElementById('burger');
+  const nav = document.getElementById('nav');
+  const sousMenus = [...document.querySelectorAll('.sous')];
+  const mobile = () => window.matchMedia('(max-width: 1000px)').matches;
+
+  // Header au scroll
+  const majHeader = () => header && header.classList.toggle('scrolle', window.scrollY > 12);
+  majHeader();
+  window.addEventListener('scroll', majHeader, { passive: true });
+
+  // Menu burger
+  const fermerNav = () => {
+    if (!nav) return;
+    nav.classList.remove('ouvert');
+    burger && burger.setAttribute('aria-expanded', 'false');
+    burger && burger.setAttribute('aria-label', 'Ouvrir le menu');
+  };
+  if (burger && nav) {
+    burger.addEventListener('click', () => {
+      const ouvert = nav.classList.toggle('ouvert');
+      burger.setAttribute('aria-expanded', String(ouvert));
+      burger.setAttribute('aria-label', ouvert ? 'Fermer le menu' : 'Ouvrir le menu');
+    });
+  }
+
+  // Sous-menus : clic / clavier, survol géré en CSS sur desktop
+  const fermerSous = (sauf) => sousMenus.forEach((s) => {
+    if (s === sauf) return;
+    s.classList.remove('ouvert');
+    s.querySelector('button').setAttribute('aria-expanded', 'false');
+  });
+  sousMenus.forEach((s) => {
+    const bouton = s.querySelector('button');
+    bouton.addEventListener('click', () => {
+      const ouvert = !s.classList.contains('ouvert');
+      fermerSous(s);
+      s.classList.toggle('ouvert', ouvert);
+      bouton.setAttribute('aria-expanded', String(ouvert));
+    });
+    s.addEventListener('mouseenter', () => { if (!mobile()) bouton.setAttribute('aria-expanded', 'true'); });
+    s.addEventListener('mouseleave', () => { if (!mobile() && !s.classList.contains('ouvert')) bouton.setAttribute('aria-expanded', 'false'); });
+    s.addEventListener('focusout', (e) => {
+      if (!mobile() && !s.contains(e.relatedTarget)) { s.classList.remove('ouvert'); bouton.setAttribute('aria-expanded', 'false'); }
+    });
+  });
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('.sous')) fermerSous(null);
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    const ouvert = sousMenus.find((s) => s.classList.contains('ouvert'));
+    fermerSous(null);
+    if (ouvert) ouvert.querySelector('button').focus();
+    else if (nav && nav.classList.contains('ouvert')) { fermerNav(); burger.focus(); }
+  });
+
+  // Apparitions au défilement
+  const reduit = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const aApparaitre = document.querySelectorAll('.apparait, .cascade, .grappe, .grappe-zone, .decoupe');
+  if (reduit || !('IntersectionObserver' in window)) {
+    aApparaitre.forEach((el) => el.classList.add('vu'));
+  } else {
+    const obsApparition = new IntersectionObserver((entrees) => {
+      entrees.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('vu'); obsApparition.unobserve(en.target); } });
+    }, { threshold: 0.15 });
+    aApparaitre.forEach((el) => obsApparition.observe(el));
+  }
+
+  // Parallaxe : uniquement transform, éléments visibles, desktop, sans mouvement réduit
+  const elements = [...document.querySelectorAll('[data-vitesse]')];
+  const visibles = new Set();
+  let enAttente = false;
+  const parallaxeActive = () => !reduit && window.innerWidth > 768;
+  const appliquer = () => {
+    enAttente = false;
+    const actif = parallaxeActive();
+    const milieu = window.innerHeight / 2;
+    visibles.forEach((el) => {
+      if (!actif) { el.style.translate = ''; el.style.scale = ''; return; }
+      const r = el.getBoundingClientRect();
+      const ecart = r.top + r.height / 2 - milieu;
+      const v = parseFloat(el.dataset.vitesse) || 0;
+      const y = Math.max(-60, Math.min(60, ecart * v));
+      const zoom = el.tagName === 'IMG' ? 1 + Math.min(0.06, Math.abs(ecart) / 12000) : 1;
+      el.style.translate = `0 ${y.toFixed(1)}px`;
+      if (el.tagName === 'IMG') el.style.scale = zoom.toFixed(3);
+    });
+  };
+  const demander = () => { if (!enAttente) { enAttente = true; requestAnimationFrame(appliquer); } };
+  if ('IntersectionObserver' in window && elements.length) {
+    const obsParallaxe = new IntersectionObserver((entrees) => {
+      entrees.forEach((en) => { if (en.isIntersecting) visibles.add(en.target); else visibles.delete(en.target); });
+      demander();
+    }, { rootMargin: '120px 0px' });
+    elements.forEach((el) => obsParallaxe.observe(el));
+    window.addEventListener('scroll', demander, { passive: true });
+    window.addEventListener('resize', demander);
+  }
+}
+
+/* Formulaires : rien n'est envoyé depuis cette maquette, on confirme seulement la saisie */
+{
+  document.querySelectorAll('form[data-form]').forEach((form) => {
+    const etat = form.querySelector('.etat');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        if (etat) { etat.className = 'etat erreur'; etat.textContent = 'Merci de compléter les champs obligatoires.'; }
+        return;
+      }
+      if (etat) {
+        etat.className = 'etat ok';
+        etat.textContent = 'Merci ! Votre message est prêt. L’envoi en ligne sera branché à la mise en ligne du site : en attendant, écrivez à lespetitesfivoises@gmail.com.';
+      }
+    });
+  });
+}
+
+/* Damier : le motif glisse plus lentement que la page */
+{
+  const fonds = [...document.querySelectorAll('[data-fond]')];
+  const reduit = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (fonds.length && !reduit) {
+    let attente = false;
+    const maj = () => {
+      attente = false;
+      fonds.forEach((el) => {
+        const r = el.getBoundingClientRect();
+        if (r.bottom < 0 || r.top > window.innerHeight) return;
+        el.style.setProperty('--decal', `${(r.top * (parseFloat(el.dataset.fond) || 0)).toFixed(1)}px`);
+      });
+    };
+    window.addEventListener('scroll', () => { if (!attente) { attente = true; requestAnimationFrame(maj); } }, { passive: true });
+    maj();
+  }
+}
+
+/* Les Petites Fivoises — version « bulles », charte : vert #1A785B, lilas #BE98C6, moutarde #F3B158, orange #ED6F3B, crème #FFFCF7
+   Titres : Fredoka (au plus près de Tondu Beta) · Texte : Carlito (équivalent libre de Calibri) */
+:root {
+  color-scheme: light dark;
+  --creme: light-dark(#FFFCF7, #15211C);
+  --encre: light-dark(#1D1D1B, #F4EEE4);
+  --encre-2: light-dark(#45453F, #CFD6D1);
+  --titre: light-dark(#1A785B, #A6DCC7);
+  --vert: #1A785B;
+  --vert-fonce: #13573F;
+  --lilas: #BE98C6;
+  --moutarde: #F3B158;
+  --orange: #ED6F3B;
+  --orange-texte: light-dark(#B84A1C, #F49A72);
+  --sombre: #1D1D1B;
+  --trait: light-dark(#E7DED2, #2E3D36);
+  --f-titre: 'Fredoka', 'Arial Rounded MT Bold', Arial, sans-serif;
+  --f-texte: 'Carlito', Calibri, 'Open Sans', Arial, sans-serif;
+  --max: 1200px;
+}
+:root[data-theme=light] { color-scheme: light; }
+:root[data-theme=dark] { color-scheme: dark; }
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-padding-top: 96px; }
+body { margin: 0; background: var(--creme); color: var(--encre); font: 18px/1.65 var(--f-texte); overflow-x: clip; }
+h1, h2, h3 { font-family: var(--f-titre); font-weight: 600; line-height: 1.12; margin: 0; color: var(--titre); }
+p, ul { margin: 0; }
+a { color: inherit; }
+img { display: block; max-width: 100%; height: auto; }
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+.logo-sombre { display: none; }
+:root[data-theme=dark] .logo-clair { display: none; }
+:root[data-theme=dark] .logo-sombre { display: block; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme=light]) .logo-clair { display: none; } :root:not([data-theme=light]) .logo-sombre { display: block; } }
+
+/* Baseline en capitales espacées (charte) */
+.baseline { font: 700 13px/1.4 var(--f-texte); letter-spacing: .24em; text-transform: uppercase; color: var(--orange-texte); margin-bottom: 14px; }
+.chapo { font-size: 19px; color: var(--encre-2); }
+.liste { list-style: none; padding: 0; display: grid; gap: 8px; }
+.liste li { position: relative; padding-left: 22px; }
+.liste li::before { content: ""; position: absolute; left: 0; top: .55em; width: 10px; height: 10px; border-radius: 50%; border: 2.5px solid currentColor; }
+
+/* Boutons pilule */
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 10px 26px; border-radius: 999px; font: 700 16px/1.2 var(--f-texte); text-decoration: none; border: 2px solid var(--vert); color: var(--vert); background: transparent; cursor: pointer; transition: transform .2s, background-color .2s, color .2s; }
+.btn:hover { transform: translateY(-2px); background: var(--vert); color: #FFFCF7; }
+.btn-plein { background: var(--vert); color: #FFFCF7; }
+.btn-plein:hover { background: var(--vert-fonce); border-color: var(--vert-fonce); }
+.btn-orange { background: var(--orange); border-color: var(--orange); color: var(--sombre); }
+.btn-orange:hover { background: #F2814F; border-color: #F2814F; color: var(--sombre); }
+.btn-sombre { border-color: var(--sombre); color: var(--sombre); }
+.btn-sombre:hover { background: var(--sombre); color: #FFFCF7; }
+.btn-clair { border-color: #FFFCF7; color: #FFFCF7; }
+.btn-clair:hover { background: #FFFCF7; color: var(--vert); }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+
+/* Header */
+.header { position: sticky; top: 0; z-index: 50; background: var(--creme); border-bottom: 1px solid var(--trait); transition: background-color .3s, box-shadow .3s; }
+.header.scrolle { background: color-mix(in srgb, var(--creme) 45%, transparent); border-bottom-color: transparent; backdrop-filter: blur(14px) saturate(1.2); -webkit-backdrop-filter: blur(14px) saturate(1.2); }
+.header-in { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 84px; }
+.logo { display: flex; text-decoration: none; }
+.logo img { width: 68px; height: 66px; }
+.nav { display: flex; align-items: center; gap: 6px; }
+.nav > ul { display: flex; align-items: center; gap: 2px; list-style: none; margin: 0; padding: 0; }
+.nav a.lien, .nav button.lien { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 8px 13px; border: 0; background: none; color: var(--encre); font: 700 16px var(--f-texte); text-decoration: none; cursor: pointer; border-radius: 999px; }
+.nav a.lien:hover, .nav button.lien:hover { color: var(--vert); }
+.nav a[aria-current=page], .sous-menu a[aria-current=page] { color: var(--vert); text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 7px; text-decoration-color: var(--moutarde); }
+.chevron { font-size: 11px; transition: transform .2s; }
+.sous { position: relative; }
+.sous-menu { position: absolute; top: calc(100% + 8px); left: 0; min-width: 270px; list-style: none; margin: 0; padding: 8px; background: var(--creme); border: 1px solid var(--trait); border-radius: 22px; box-shadow: 0 16px 40px rgb(0 0 0 / .10); opacity: 0; visibility: hidden; transform: translateY(-6px); transition: opacity .2s, transform .2s, visibility .2s; }
+.sous-menu a { display: block; padding: 11px 14px; border-radius: 14px; text-decoration: none; font-weight: 700; font-size: 16px; }
+.sous-menu a:hover { color: var(--vert); }
+.sous.ouvert .sous-menu { opacity: 1; visibility: visible; transform: none; }
+.sous.ouvert .chevron { transform: rotate(180deg); }
+@media (hover: hover) and (min-width: 1001px) { .sous:hover .sous-menu { opacity: 1; visibility: visible; transform: none; } }
+.nav .btn { margin-left: 8px; }
+.burger { display: none; width: 48px; height: 48px; border: 0; border-radius: 50%; background: var(--orange); color: var(--sombre); cursor: pointer; align-items: center; justify-content: center; }
+.burger svg { width: 22px; height: 22px; }
+@media (max-width: 1000px) {
+  .burger { display: inline-flex; }
+  .nav { position: fixed; inset: 84px 0 auto 0; max-height: calc(100vh - 84px); overflow-y: auto; flex-direction: column; align-items: stretch; padding: 16px 24px 32px; background: var(--creme); box-shadow: 0 16px 30px rgb(0 0 0 / .08); transform: translateY(-120%); visibility: hidden; transition: transform .3s, visibility .3s; }
+  .nav.ouvert { transform: none; visibility: visible; }
+  .nav > ul { flex-direction: column; align-items: stretch; }
+  .nav a.lien, .nav button.lien { width: 100%; justify-content: space-between; font-size: 18px; padding: 12px 6px; }
+  .sous-menu { position: static; box-shadow: none; border: 0; padding: 0 0 0 14px; opacity: 1; visibility: visible; transform: none; max-height: 0; overflow: hidden; transition: max-height .3s; }
+  .sous.ouvert .sous-menu { max-height: 400px; }
+  .nav .btn { margin: 16px 0 0; }
+}
+
+/* Bandeau photo (accueil) et photos en deux (pages) */
+.hero-un { position: relative; height: min(76vh, 720px); min-height: 420px; overflow: hidden; }
+.hero-un > img { width: 100%; height: 112%; object-fit: cover; }
+.hero { position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); height: min(46vh, 420px); min-height: 280px; overflow: hidden; }
+.hero figure { margin: 0; overflow: hidden; }
+.hero figure img { width: 100%; height: 115%; object-fit: cover; }
+@media (max-width: 640px) { .hero-un { height: 60vh; } .hero { height: 34vh; } }
+
+/* Bulles allégées */
+.zone-bulles { position: relative; padding: 0 0 72px; }
+.bulle { position: relative; padding: 36px 44px 40px; border-radius: 120px 150px 140px 110px / 100px 110px 130px 110px; }
+.bulle::after { content: ""; position: absolute; width: 70px; height: 54px; background: inherit; }
+.queue-hg::after { left: 12%; top: -34px; clip-path: polygon(0 0, 100% 100%, 30% 100%); }
+.queue-bg::after { left: 12%; bottom: -36px; clip-path: polygon(40% 0, 100% 0, 0 100%); }
+.queue-bd::after { right: 16%; bottom: -40px; clip-path: polygon(0 0, 70% 0, 85% 100%); }
+.b-lilas { background: var(--lilas); color: var(--sombre); }
+.b-moutarde { background: var(--moutarde); color: var(--sombre); }
+.b-orange { background: var(--orange); color: var(--sombre); }
+.b-vert { background: var(--vert); color: #FFFCF7; }
+.bulle h1, .bulle h2, .bulle h3 { color: inherit; }
+.bulle.intro { max-width: 760px; margin: -96px auto 0; padding: 48px 72px 52px; z-index: 2; text-align: center; }
+.bulle.intro .baseline { color: var(--sombre); }
+.bulle.intro h1 { font-size: clamp(26px, 3.3vw, 40px); }
+.bulle.intro p.sous-ligne { margin-top: 14px; font-size: 18px; }
+.duo-bulles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 64px; max-width: 900px; margin: 88px auto 0; align-items: start; }
+.duo-bulles .bulle:nth-child(2) { margin-top: 48px; }
+.duo-bulles h3 { font-size: 22px; margin-bottom: 8px; }
+.duo-bulles p { font-size: 16px; }
+.bulle-badge { display: flex; gap: 16px; align-items: center; margin-top: 14px; }
+.bulle-badge img { width: 64px; height: 64px; border-radius: 50%; flex: none; }
+.bulle-badge span { font-size: 14px; font-weight: 700; }
+@media (max-width: 860px) {
+  .bulle { border-radius: 44px; padding: 32px 28px 36px; }
+  .bulle.intro { margin-top: -56px; padding: 36px 28px 40px; }
+  .duo-bulles { grid-template-columns: minmax(0, 1fr); gap: 56px; margin-top: 64px; }
+  .duo-bulles .bulle:nth-child(2) { margin-top: 0; }
+}
+
+/* Mascotte : bulle verte avec un visage du logo */
+.mascotte { position: absolute; width: 132px; height: 166px; border-radius: 50% 50% 46% 54% / 58% 60% 40% 42%; background: var(--vert); display: grid; place-items: center; z-index: 3; }
+.mascotte::after { content: ""; position: absolute; right: -12px; top: 10px; width: 40px; height: 34px; background: var(--vert); clip-path: polygon(0 100%, 100% 0, 40% 100%); }
+.mascotte img { width: 64%; height: auto; }
+.mascotte.m-intro { left: max(24px, calc(50% - 520px)); top: 10px; }
+.mascotte.m-petite { position: relative; width: 104px; height: 130px; }
+@media (max-width: 1000px) { .mascotte.m-intro { left: 24px; top: -150px; width: 92px; height: 116px; } }
+@media (max-width: 640px) { .mascotte.m-intro { display: none; } }
+
+/* Anneau moutarde (motif de la charte) */
+.anneau { position: absolute; border-radius: 50%; border-style: solid; border-color: var(--moutarde); pointer-events: none; }
+
+/* Section scindée : photo + texte */
+.scinde { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); min-height: 600px; }
+.scinde figure { margin: 0; position: relative; overflow: hidden; }
+.scinde figure img { width: 100%; height: 110%; object-fit: cover; }
+.panneau { position: relative; overflow: hidden; padding: 72px clamp(24px, 5vw, 72px); display: flex; flex-direction: column; justify-content: center; }
+.panneau h2 { font-size: clamp(28px, 3vw, 38px); color: inherit; }
+.panneau .liste { margin-top: 24px; font-size: 17px; }
+.panneau .note { margin-top: 20px; font-weight: 700; }
+.p-moutarde { background: var(--moutarde); color: var(--sombre); }
+.p-lilas { background: var(--lilas); color: var(--sombre); }
+.p-vert { background: var(--vert); color: #FFFCF7; }
+.p-vert .btn { border-color: #FFFCF7; color: #FFFCF7; }
+.p-vert .btn:hover { background: #FFFCF7; color: var(--vert); }
+.p-moutarde .btn, .p-lilas .btn { border-color: var(--sombre); color: var(--sombre); }
+.p-moutarde .btn:hover, .p-lilas .btn:hover { background: var(--sombre); color: #FFFCF7; }
+.p-moutarde .btn-plein, .p-lilas .btn-plein { background: var(--sombre); color: #FFFCF7; }
+.infos { display: flex; flex-wrap: wrap; gap: 14px 28px; margin-top: 40px; font-size: 14px; font-weight: 700; }
+.infos span { display: inline-flex; align-items: center; gap: 8px; }
+.infos svg { width: 18px; height: 18px; }
+.tampon { position: absolute; right: 24px; bottom: 24px; width: 104px; height: 104px; border-radius: 30px; background: var(--vert); display: grid; place-items: center; }
+.tampon img { width: 76%; height: auto; }
+@media (max-width: 860px) { .scinde { grid-template-columns: minmax(0, 1fr); } .scinde figure { aspect-ratio: 4 / 3; } .scinde.inverse figure { order: -1; } }
+
+/* Sections de contenu */
+.section { padding: 88px 0; }
+.section h2 { font-size: clamp(28px, 3vw, 38px); }
+.intro-texte { max-width: 820px; margin: 0 auto; text-align: center; }
+.intro-texte .chapo { margin-top: 16px; }
+.cartes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 44px; }
+.carte { padding: 32px 28px; border-radius: 32px; color: var(--sombre); display: flex; flex-direction: column; gap: 10px; }
+.carte:nth-child(3n+1) { background: var(--moutarde); }
+.carte:nth-child(3n+2) { background: var(--lilas); }
+.carte:nth-child(3n) { background: var(--orange); }
+.carte h3 { font-size: 24px; color: var(--sombre); }
+.carte p, .carte li { font-size: 16px; }
+.carte .num { font: 600 38px/1 var(--f-titre); }
+.carte .btn { margin-top: auto; align-self: flex-start; border-color: var(--sombre); color: var(--sombre); }
+.produits { list-style: none; padding: 0; display: grid; margin-top: 6px; }
+.produits li { display: flex; justify-content: space-between; gap: 12px; border-bottom: 1px dashed rgb(29 29 27 / .3); padding: 7px 0; }
+.produits li span:last-child { font-weight: 700; white-space: nowrap; }
+@media (max-width: 860px) { .cartes { grid-template-columns: minmax(0, 1fr); } }
+
+/* Tarifs */
+.tarif-bloc { margin-top: 40px; }
+.tarif-bloc h3 { font-size: 24px; margin-bottom: 6px; }
+.tarifs-table { width: 100%; border-collapse: collapse; font-size: 17px; table-layout: fixed; }
+.tarifs-table th, .tarifs-table td { text-align: left; padding: 13px 12px 13px 0; border-bottom: 1px solid var(--trait); vertical-align: top; }
+.tarifs-table th { font-size: 13px; text-transform: uppercase; letter-spacing: .14em; color: var(--encre-2); }
+.tarifs-table td.prix { font-weight: 700; }
+.tarifs-table td.bonus { color: var(--titre); font-weight: 700; }
+.mention { margin-top: 18px; font-size: 15px; color: var(--encre-2); }
+@media (max-width: 640px) {
+  .tarifs-table thead, .tarifs-table colgroup { display: none; }
+  .tarifs-table, .tarifs-table tbody { display: block; }
+  .tarifs-table tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 16px; padding: 12px 0; border-bottom: 1px solid var(--trait); }
+  .tarifs-table td { display: block; padding: 0; border: 0; }
+  .tarifs-table td:first-child { grid-column: 1 / -1; }
+  .tarifs-table td.bonus::before { content: "Bonus "; font-weight: 400; }
+  .tarifs-table td.vide { display: none; }
+}
+
+/* Avis en bulles */
+.avis { position: relative; overflow: hidden; padding: 96px 0; }
+.avis .intro-texte h2 { font-size: clamp(28px, 3vw, 38px); }
+.avis-grille { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px; margin-top: 56px; align-items: start; }
+.avis-grille .bulle:nth-child(2) { margin-top: 40px; }
+.avis-grille .qui { font-family: var(--f-titre); font-weight: 600; font-size: 24px; }
+.avis-grille .quoi { font-size: 12px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; margin-bottom: 4px; }
+.avis-grille p:last-child { margin-top: 8px; font-size: 16px; }
+@media (max-width: 860px) { .avis-grille { grid-template-columns: minmax(0, 1fr); gap: 56px; } .avis-grille .bulle:nth-child(2) { margin-top: 0; } }
+
+/* Formulaire */
+.form { display: grid; gap: 16px; }
+.form .rang { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+@media (max-width: 640px) { .form .rang { grid-template-columns: minmax(0, 1fr); } }
+.form label { display: grid; gap: 6px; font-weight: 700; font-size: 15px; }
+.form input, .form select, .form textarea { width: 100%; font: 16px var(--f-texte); padding: 12px 16px; border: 2px solid var(--vert); border-radius: 18px; background: #FFFCF7; color: var(--sombre); }
+.form textarea { min-height: 140px; resize: vertical; }
+.form .case { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; }
+.form .case input { width: 22px; height: 22px; flex: none; margin-top: 2px; }
+.etat { min-height: 1.6em; font-weight: 700; }
+.etat.ok { color: var(--titre); }
+.etat.erreur { color: light-dark(#B0301A, #F49A72); }
+.contact-grille { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 56px; align-items: start; }
+.contact-grille .bulles { display: grid; gap: 52px; }
+@media (max-width: 860px) { .contact-grille { grid-template-columns: minmax(0, 1fr); } }
+.texte-long { max-width: 760px; }
+.texte-long h2 { font-size: 24px; margin: 40px 0 10px; }
+.texte-long p { margin-bottom: 10px; color: var(--encre-2); }
+
+/* Footer orange */
+.footer { position: relative; overflow: hidden; background: var(--orange); color: var(--sombre); padding: 72px 0 0; }
+.footer-anneau { position: absolute; width: 260px; height: 260px; border-radius: 50%; border: 40px solid var(--moutarde); right: -110px; top: -130px; pointer-events: none; }
+.footer-in { position: relative; display: grid; grid-template-columns: minmax(0, 1.1fr) repeat(3, minmax(0, 1fr)); gap: 40px; }
+.footer-logo { display: inline-block; }
+.footer-logo img { width: 160px; height: auto; }
+.footer-marque p { margin-top: 16px; font-size: 15px; max-width: 26ch; }
+.footer h3 { font-family: var(--f-texte); font-size: 13px; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: var(--sombre); margin-bottom: 14px; }
+.footer ul { list-style: none; padding: 0; display: grid; gap: 7px; font-size: 16px; }
+.footer a { color: var(--sombre); text-decoration: none; }
+.footer a:hover { text-decoration: underline; }
+.footer address { font-style: normal; font-size: 16px; display: grid; gap: 7px; }
+.reseaux { display: flex; gap: 10px; margin-top: 18px; }
+.reseaux a { width: 46px; height: 46px; border-radius: 50%; background: var(--vert); color: #FFFCF7; display: grid; place-items: center; transition: transform .25s, background-color .25s; }
+.reseaux a:hover { background: var(--vert-fonce); transform: translateY(-3px) rotate(-6deg); text-decoration: none; }
+.reseaux svg { width: 22px; height: 22px; }
+.footer-bas { position: relative; margin-top: 56px; border-top: 1px solid rgb(29 29 27 / .3); padding: 18px 0 24px; font-size: 14px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; }
+@media (max-width: 960px) { .footer-in { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .footer-in { grid-template-columns: minmax(0, 1fr); } }
+
+/* Effets : apparitions, cascade, rebonds */
+.apparait { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s ease; }
+.apparait.vu { opacity: 1; transform: none; }
+.cascade > * { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
+.cascade.vu > * { opacity: 1; transform: none; }
+.cascade > :nth-child(2) { transition-delay: .1s; } .cascade > :nth-child(3) { transition-delay: .2s; } .cascade > :nth-child(4) { transition-delay: .3s; } .cascade > :nth-child(5) { transition-delay: .4s; } .cascade > :nth-child(6) { transition-delay: .5s; }
+.duo-bulles > .apparait:nth-child(2), .avis-grille > .apparait:nth-child(2), .cartes > .apparait:nth-child(2) { transition-delay: .15s; }
+.avis-grille > .apparait:nth-child(3), .cartes > .apparait:nth-child(3) { transition-delay: .3s; }
+.bulle.apparait { transform: translateY(26px) scale(.94); transform-origin: 20% 100%; transition: opacity .7s ease, transform .8s cubic-bezier(.3, 1.4, .5, 1); }
+.bulle.apparait.vu { transform: none; }
+.mascotte.apparait { transform: scale(.6) rotate(-10deg); transition: opacity .6s ease, transform .9s cubic-bezier(.3, 1.6, .5, 1) .2s; }
+.mascotte.apparait.vu { transform: none; }
+.carte, .avis-grille .bulle { transition: opacity .7s ease, transform .8s cubic-bezier(.3, 1.4, .5, 1), translate .3s ease; }
+.carte:hover { translate: 0 -6px; }
+@media (prefers-reduced-motion: reduce) { .apparait, .cascade > *, .bulle.apparait, .mascotte.apparait { opacity: 1; transform: none; } }
+@media (max-width: 860px) { .panneau .anneau { display: none; } }
+
+/* ---- Maquette dessinée : menu, accueil ---- */
+.btn-sombre-plein { background: var(--sombre); border-color: var(--sombre); color: #FFFCF7; }
+.btn-sombre-plein:hover { background: var(--vert); border-color: var(--vert); color: #FFFCF7; }
+.nav-reseaux { display: flex; gap: 8px; margin-left: 10px; }
+.nav-reseaux a { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; color: var(--encre); border: 2px solid currentColor; transition: background-color .2s, color .2s, transform .2s; }
+.nav-reseaux a:hover { background: var(--vert); border-color: var(--vert); color: #FFFCF7; transform: rotate(-8deg); }
+.nav-reseaux svg { width: 19px; height: 19px; }
+@media (max-width: 1000px) { .nav-reseaux { margin: 18px 0 0; } }
+
+.hero-accueil { height: min(78vh, 740px); min-height: 440px; }
+.hero-logo { position: absolute; left: 50%; top: 50%; width: clamp(150px, 19vw, 260px); height: auto; transform: translate(-50%, -58%); filter: drop-shadow(0 6px 24px rgb(0 0 0 / .45)); animation: logo-entre 1.1s cubic-bezier(.3, 1.4, .5, 1) both; }
+@keyframes logo-entre { from { opacity: 0; scale: .8; } }
+
+/* Personnages du logo en décoration */
+.perso-intro { position: absolute; left: max(16px, calc(50% - 560px)); top: -30px; width: 170px; height: auto; z-index: 3; rotate: -8deg; }
+@media (max-width: 1000px) { .perso-intro { width: 110px; top: -120px; left: 16px; } }
+@media (max-width: 640px) { .perso-intro { display: none; } }
+.perso-coin { position: absolute; right: -36px; bottom: -44px; width: 190px; height: auto; rotate: -10deg; z-index: 2; }
+
+/* Grappe de bulles superposées, apparition une à une */
+.grappe-zone { position: relative; overflow-x: clip; padding: 0 0 96px; }
+.grappe { position: relative; max-width: 1080px; }
+.grappe .bulle { width: min(100%, 460px); }
+.grappe .g1 { width: min(100%, 720px); margin: -140px 0 0 170px; z-index: 1; padding: 48px 64px 56px; }
+.grappe .g1 h1 { font-size: clamp(28px, 3.4vw, 42px); color: var(--sombre); }
+.grappe .g1 .baseline { color: var(--sombre); }
+.grappe .g1 .sous-ligne { margin-top: 12px; font-size: 18px; }
+.grappe .g2 { margin: -46px 30px 0 auto; z-index: 2; }
+.grappe .g3 { margin: -64px 0 0 150px; z-index: 3; }
+.grappe .g4 { width: min(100%, 410px); margin: -96px 110px 0 auto; z-index: 4; }
+.grappe h3 { font-size: 23px; margin-bottom: 6px; }
+.grappe .bulle p { font-size: 16px; }
+.perso-grappe { position: absolute; left: -40px; top: 300px; width: 210px; height: auto; z-index: 2; rotate: 8deg; }
+.anneau-droite { right: -120px; top: 80px; width: 260px; height: 260px; border-width: 34px; border-color: var(--orange); }
+.grappe .bulle, .grappe .perso-grappe { opacity: 0; transform: translateY(34px) scale(.86); transform-origin: 30% 100%; transition: opacity .6s ease, transform .9s cubic-bezier(.3, 1.45, .5, 1); }
+.grappe.vu .bulle, .grappe.vu .perso-grappe { opacity: 1; transform: none; }
+.grappe .g2 { transition-delay: .45s; } .grappe .g3 { transition-delay: .9s; } .grappe .g4 { transition-delay: 1.35s; } .grappe .perso-grappe { transition-delay: .7s; }
+@media (max-width: 900px) {
+  .grappe .bulle, .grappe .g1, .grappe .g4 { width: 100%; margin: -18px 0 0; }
+  .grappe .g1 { margin-top: -70px; padding: 36px 28px 44px; }
+  .grappe .g2, .grappe .g4 { margin-left: 8%; width: 92%; }
+  .grappe .g3 { width: 92%; }
+  .perso-grappe { display: none; }
+  .anneau-droite { width: 160px; height: 160px; border-width: 22px; right: -90px; }
+}
+
+/* Filet pointillé et ciseaux animés */
+.decoupe { position: relative; height: 44px; margin: 0 0 8px; color: var(--vert); overflow: hidden; }
+.decoupe::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; border-top: 3px dashed currentColor; }
+.ciseaux { position: absolute; left: 12px; top: 2px; width: 64px; height: 40px; background: var(--creme); transition: translate 4.5s cubic-bezier(.45, 0, .3, 1); }
+.decoupe.vu .ciseaux { translate: calc(100vw - 100px) 0; }
+.lame-haut, .lame-bas { transform-origin: 30px 20px; }
+.decoupe.vu .lame-haut { animation: coupe-h .35s ease-in-out 12 alternate; }
+.decoupe.vu .lame-bas { animation: coupe-b .35s ease-in-out 12 alternate; }
+@keyframes coupe-h { to { transform: rotate(12deg); } }
+@keyframes coupe-b { to { transform: rotate(-12deg); } }
+@media (prefers-reduced-motion: reduce) { .decoupe.vu .ciseaux { translate: none; } }
+
+/* Texte sur lilas + portrait */
+.texte-portrait { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); min-height: 640px; }
+.tp-texte { position: relative; overflow: hidden; background: var(--lilas); color: var(--sombre); padding: 80px clamp(24px, 5vw, 80px) 100px; display: flex; flex-direction: column; justify-content: center; }
+.tp-texte .baseline, .tp-texte h2, .tp-texte .chapo { color: var(--sombre); }
+.tp-texte h2 { font-size: clamp(28px, 3vw, 38px); }
+.tp-texte .chapo { margin-top: 16px; }
+.tp-texte .liste { margin-top: 22px; }
+.perso-bord { position: absolute; right: -70px; bottom: -60px; width: 230px; height: auto; rotate: -14deg; }
+.tp-photo { margin: 0; overflow: hidden; }
+.tp-photo img { width: 100%; height: 110%; object-fit: cover; object-position: 50% 30%; }
+@media (max-width: 860px) { .texte-portrait { grid-template-columns: minmax(0, 1fr); } .tp-photo { aspect-ratio: 4 / 5; order: -1; } .perso-bord { width: 150px; } }
+
+/* Réalisations : diaporama sur fond vert */
+.realisations { position: relative; overflow: hidden; background: var(--vert); color: #FFFCF7; padding: 96px 0 104px; }
+.realisations .baseline { color: var(--moutarde); }
+.realisations h2 { color: #FFFCF7; font-size: clamp(28px, 3vw, 40px); }
+.anneau-gauche { left: -120px; top: 34%; width: 250px; height: 250px; border-width: 34px; border-color: var(--orange); z-index: 2; }
+.defile { overflow: hidden; margin-top: 48px; padding: 28px 0 36px; outline-offset: -4px; }
+.piste { display: flex; width: max-content; animation: defile 60s linear infinite; }
+.doublon { display: flex; }
+.polaroid { margin: 0 40px 0 0; width: 280px; flex: none; background: #FFFCF7; padding: 12px 12px 14px; border-radius: 6px; box-shadow: 0 18px 40px rgb(0 0 0 / .28); rotate: var(--r); transition: rotate .4s ease, scale .4s ease; }
+.polaroid:hover { rotate: 0deg; scale: 1.04; }
+.polaroid img { width: 100%; height: 320px; object-fit: cover; border-radius: 3px; }
+.polaroid figcaption { color: var(--sombre); font-size: 15px; font-weight: 700; text-align: center; padding-top: 10px; }
+.defile:hover .piste, .defile:focus .piste { animation-play-state: paused; }
+@keyframes defile { to { transform: translateX(-50%); } }
+.reals-texte { margin-top: 32px; }
+.reals-texte .grand { font-family: var(--f-titre); font-weight: 500; font-size: clamp(22px, 2.4vw, 28px); line-height: 1.3; }
+.reals-texte .chapo { color: #D8EDE4; margin-top: 10px; }
+@media (prefers-reduced-motion: reduce) { .piste { animation: none; } .defile { overflow-x: auto; } .doublon { display: none; } }
+.scinde figure .perso-coin { position: absolute; width: 190px; height: auto; object-fit: contain; right: -36px; bottom: -44px; }
+
+/* ---- Maquette corrigée : bulles dessinées ---- */
+.btn-orange-plein { background: var(--orange); border-color: var(--orange); color: #FFFCF7; }
+.btn-orange-plein:hover { background: var(--sombre); border-color: var(--sombre); color: #FFFCF7; }
+.nav-reseaux a { background: var(--moutarde); border-color: var(--moutarde); color: var(--sombre); }
+.nav-reseaux a:hover { background: var(--vert); border-color: var(--vert); color: #FFFCF7; }
+
+.grappe-zone { position: relative; z-index: 2; overflow-x: clip; padding: 0 20px 72px; }
+.grappe { position: relative; container-type: inline-size; width: min(100%, 1080px); aspect-ratio: 2335 / 1602; margin: -80px auto 0; }
+.bl { position: absolute; }
+.bl .forme { display: block; width: 100%; height: auto; }
+.bl .txt { position: absolute; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; color: var(--sombre); }
+.bl-lilas { left: 3.47%; top: 0; width: 86.94%; z-index: 1; transform-origin: 8% 2%; }
+.bl-lilas .txt { left: 15%; right: 10%; top: 17%; bottom: 25%; }
+.bl-lilas .baseline { font-size: 1.15cqw; color: var(--sombre); margin-bottom: 1cqw; }
+.bl-lilas h1 { max-width: 54cqw; font-size: 3.6cqw; line-height: 1.12; color: var(--sombre); }
+.bl-lilas .sous-ligne { font-size: 1.65cqw; margin-top: 1.2cqw; max-width: 46cqw; }
+.bl-moutarde { left: 50.88%; top: 46.57%; width: 49.12%; z-index: 2; transform-origin: 100% 100%; }
+.bl-moutarde .txt { left: 26%; right: 9%; top: 12%; bottom: 24%; }
+.bl-moutarde .h3 { font-size: 2.1cqw; }
+.bl-moutarde p { font-size: 1.45cqw; margin: .5cqw 0 1.2cqw; }
+.bl-moutarde .btn { font-size: 1.35cqw; padding: .9cqw 1.8cqw; }
+.bl-orange { left: 0; top: 46.63%; width: 59.19%; z-index: 3; transform-origin: 10% 100%; }
+.bl-orange .txt { left: 9%; right: 11%; top: 13%; bottom: 19%; }
+.bl-orange .h3, .bl-orange p { color: #FFFCF7; }
+.bl-orange .h3 { font-size: 2.3cqw; }
+.bl-orange p { font-size: 1.5cqw; margin-top: .6cqw; }
+.bl .h3 { font-family: var(--f-titre); font-weight: 600; line-height: 1.15; color: var(--sombre); }
+.logos-bonus { display: flex; align-items: center; gap: 1.6cqw; margin-top: 1.4cqw; text-decoration: none; }
+.logos-bonus img { height: 6.4cqw; width: auto; }
+.logos-bonus img:first-child { filter: invert(1) brightness(1.2); }
+.logos-bonus img:last-child { background: #FFFCF7; border-radius: 50%; padding: .3cqw; }
+.logos-bonus:hover img { transform: rotate(-4deg); transition: transform .3s; }
+
+.perso-grappe { position: absolute; left: -70px; top: 30%; width: clamp(170px, 22vw, 320px); height: auto; z-index: 3; rotate: 8deg; }
+.anneau-droite { right: -110px; top: 6%; }
+
+/* « pop » une à une */
+.grappe .bl, .grappe-zone .perso-grappe { opacity: 0; }
+.grappe.vu .bl { animation: pop .75s cubic-bezier(.2, .9, .3, 1.25) both; }
+.grappe.vu .bl-orange { animation-delay: .55s; }
+.grappe.vu .bl-moutarde { animation-delay: 1.1s; }
+.grappe-zone.vu .perso-grappe { animation: pop .7s cubic-bezier(.2, .9, .3, 1.3) 1.6s both; }
+@keyframes pop { 0% { opacity: 0; transform: scale(.25); } 55% { opacity: 1; transform: scale(1.08); } 75% { transform: scale(.96); } 100% { opacity: 1; transform: scale(1); } }
+@media (prefers-reduced-motion: reduce) { .grappe .bl, .grappe-zone .perso-grappe { opacity: 1; animation: none !important; } }
+
+@media (max-width: 760px) {
+  .grappe { aspect-ratio: auto; display: flex; flex-direction: column; margin-top: -40px; container-type: normal; }
+  .bl { position: relative; left: auto; top: auto; width: 100%; }
+  .bl .forme { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .bl .txt { position: relative; inset: auto; padding: 56px 30px 52px; }
+  .bl-lilas .txt { padding: 70px 34px 64px; }
+  .bl-orange { order: 2; margin-top: -26px; width: 96%; }
+  .bl-moutarde { order: 3; margin: -26px 0 0 auto; width: 94%; }
+  .bl-moutarde .txt { padding: 44px 28px 60px 40px; }
+  .bl-lilas .baseline { font-size: 11px; margin-bottom: 10px; }
+  .bl-lilas h1 { font-size: 28px; }
+  .bl-lilas .sous-ligne { font-size: 16px; margin-top: 10px; max-width: none; }
+  .bl .h3, .bl-orange .h3, .bl-moutarde .h3 { font-size: 22px; }
+  .bl-orange p, .bl-moutarde p { font-size: 15px; margin: 6px 0 12px; }
+  .bl-moutarde .btn { font-size: 15px; padding: 10px 18px; }
+  .logos-bonus { gap: 12px; margin-top: 12px; } .logos-bonus img { height: 58px; }
+  .perso-grappe { display: none; }
+}
+
+/* ---- Correctifs : blocs plus compacts, ciseaux superposés ---- */
+.grappe { width: min(100%, 900px); margin-top: -64px; }
+.grappe-zone { padding-bottom: 40px; }
+.perso-grappe { width: clamp(150px, 17vw, 240px); }
+.anneau-droite { width: 200px; height: 200px; border-width: 28px; right: -90px; }
+
+.decoupe { height: 0; margin: 12px 0 40px; overflow: visible; z-index: 4; }
+.decoupe::before { top: 0; }
+.ciseaux { left: 46%; top: -26px; width: 84px; height: 52px; background: none; translate: -50vw 0; opacity: 0; transition: translate 3.2s cubic-bezier(.3, .1, .3, 1), opacity .4s; }
+.decoupe.vu .ciseaux { translate: 0 0; opacity: 1; }
+.decoupe.vu .lame-haut { animation: coupe-h .32s ease-in-out 10 alternate; }
+.decoupe.vu .lame-bas { animation: coupe-b .32s ease-in-out 10 alternate; }
+@media (prefers-reduced-motion: reduce) { .ciseaux { translate: 0 0; opacity: 1; } }
+
+.texte-portrait { width: min(100% - 40px, 1100px); margin: 0 auto; min-height: 0; height: clamp(380px, 34vw, 460px); border-radius: 28px; overflow: hidden; align-items: stretch; }
+.tp-texte { padding: 40px clamp(24px, 4vw, 56px); }
+.tp-texte h2 { font-size: clamp(22px, 2.2vw, 30px); }
+.tp-texte .chapo { font-size: 16px; margin-top: 10px; }
+.tp-texte .liste { margin-top: 14px; font-size: 15px; }
+.tp-texte .liste li { margin-bottom: 4px; }
+.tp-texte .actions { margin-top: 18px; }
+.perso-bord { width: 150px; right: -40px; bottom: -40px; }
+.tp-photo { position: relative; height: 100%; }
+.tp-photo img { position: absolute; left: 0; top: -5%; width: 100%; height: 110%; }
+
+.realisations { padding: 64px 0 68px; margin-top: 64px; }
+.realisations h2 { font-size: clamp(24px, 2.4vw, 32px); }
+.defile { margin-top: 24px; padding: 20px 0 26px; }
+.polaroid { width: 210px; margin-right: 30px; padding: 9px 9px 10px; }
+.polaroid img { height: 230px; }
+.polaroid figcaption { font-size: 13px; padding-top: 8px; }
+.anneau-gauche { width: 180px; height: 180px; border-width: 26px; left: -90px; }
+.reals-texte { margin-top: 18px; }
+.reals-texte .grand { font-size: clamp(19px, 1.9vw, 23px); }
+
+.avis { padding: 64px 0; }
+
+@media (max-width: 860px) {
+  .texte-portrait { height: auto; border-radius: 22px; }
+  .tp-photo { height: 280px; order: -1; aspect-ratio: auto; }
+  .tp-texte { padding: 32px 24px 44px; }
+  .ciseaux { left: 40%; }
+}
+@media (max-width: 860px) {
+  .perso-bord { width: 110px; right: -34px; bottom: auto; top: -30px; rotate: 12deg; }
+  .anneau-gauche { display: none; }
+  .polaroid { width: 180px; } .polaroid img { height: 200px; }
+}
+.grappe { width: min(100%, 820px); }
+/* Bloc savoir-faire : pleine largeur, hauteur réduite */
+.texte-portrait { width: 100%; margin: 0; border-radius: 0; height: clamp(380px, 32vw, 460px); }
+.tp-photo img { object-position: 50% 22%; }
+@media (max-width: 860px) { .texte-portrait { height: auto; border-radius: 0; } }
+.texte-portrait { height: auto; min-height: clamp(440px, 36vw, 540px); }
+.tp-texte { padding: 64px clamp(24px, 5vw, 80px); }
+@media (max-width: 860px) { .texte-portrait { min-height: 0; } .tp-texte { padding: 36px 24px 48px; } }
+.realisations { margin-top: 0; }
+/* Ciseaux centrés, à cheval sur la jonction beige / lilas */
+.decoupe { margin: 40px 0 0; }
+.ciseaux { left: calc(50% - 42px); top: -26px; }
+@media (max-width: 860px) { .ciseaux { left: calc(50% - 42px); } }
+
+/* ---- Répartition des 4 bulles (bulles.png) ---- */
+.grappe { width: min(100%, 1180px); aspect-ratio: 3240 / 1372; margin-top: -56px; }
+.bl-lilas { left: 25.25%; top: 0; width: 52.16%; transform-origin: 8% 2%; }
+.bl-lilas .txt { left: 19%; right: 16%; top: 18%; bottom: 36%; }
+.bl-lilas .baseline { font-size: .95cqw; margin-bottom: .7cqw; }
+.bl-lilas h1 { font-size: 2.55cqw; max-width: none; }
+.bl-lilas .sous-ligne { font-size: 1.2cqw; margin-top: .7cqw; max-width: none; }
+.bl-orange { left: 0; top: 39.21%; width: 35.52%; z-index: 2; transform-origin: 9% 100%; }
+.bl-orange .txt { left: 9%; right: 12%; top: 14%; bottom: 20%; }
+.bl-orange .h3 { font-size: 1.85cqw; }
+.bl-orange p { font-size: 1.15cqw; }
+.logos-bonus { margin-top: 1cqw; gap: 1.2cqw; }
+.logos-bonus img { height: 4.6cqw; }
+.bl-moutarde { left: 38.18%; top: 67.57%; width: 29.48%; z-index: 2; transform-origin: 94% 100%; }
+.bl-moutarde .txt { left: 9%; right: 16%; top: 12%; bottom: 22%; }
+.bl-moutarde .h3 { font-size: 1.7cqw; }
+.bl-moutarde p { font-size: 1.1cqw; margin: .3cqw 0 .8cqw; }
+.bl-moutarde .btn { font-size: 1.1cqw; padding: .7cqw 1.5cqw; }
+.bl-vert { left: 70.34%; top: 34.11%; width: 29.66%; z-index: 2; transform-origin: 78% 100%; }
+.bl-vert .txt { left: 9%; right: 8%; top: 11%; bottom: 50%; }
+.bl-vert .h3, .bl-vert p { color: #FFFCF7; }
+.bl-vert .h3 { font-size: 1.75cqw; }
+.bl-vert p { font-size: 1.1cqw; margin-top: .4cqw; }
+.grappe .perso-grappe { position: absolute; left: 3%; top: -2%; width: 16%; z-index: 3; }
+.grappe.vu .bl-orange { animation-delay: .5s; }
+.grappe.vu .bl-moutarde { animation-delay: 1s; }
+.grappe.vu .bl-vert { animation: pop .75s cubic-bezier(.2, .9, .3, 1.25) 1.5s both; }
+.grappe-zone.vu .perso-grappe { animation-delay: 2s; }
+@media (max-width: 760px) {
+  .grappe { aspect-ratio: auto; }
+  .bl-lilas, .bl-orange, .bl-moutarde, .bl-vert { left: auto; top: auto; }
+  .bl-lilas .txt, .bl-orange .txt, .bl-moutarde .txt, .bl-vert .txt { inset: auto; }
+  .bl-lilas .baseline { font-size: 11px; } .bl-lilas h1 { font-size: 28px; } .bl-lilas .sous-ligne { font-size: 16px; }
+  .bl .h3, .bl-orange .h3, .bl-moutarde .h3, .bl-vert .h3 { font-size: 22px; }
+  .bl-orange p, .bl-moutarde p, .bl-vert p { font-size: 15px; }
+  .bl-moutarde .btn { font-size: 15px; padding: 10px 18px; }
+  .logos-bonus img { height: 58px; }
+  .bl-vert { order: 4; margin-top: -26px; width: 94%; }
+  .bl-vert .txt { padding: 44px 30px 120px; }
+}
+@media (max-width: 760px) {
+  .bl-lilas { width: 100%; }
+  .bl-orange { width: 96%; }
+  .bl-moutarde { width: 94%; }
+  .bl-vert { width: 94%; margin-left: 2%; }
+  .grappe .perso-grappe { display: none; }
+}
+/* Bulles entièrement sous les photos */
+.grappe { margin-top: 64px; }
+.grappe .perso-grappe { top: 2%; }
+@media (max-width: 760px) { .grappe { margin-top: 32px; } }
+/* Texte centré dans les bulles + grand visage à gauche */
+.bl .txt { align-items: center; text-align: center; }
+.bl-lilas .sous-ligne, .bl-lilas h1 { margin-left: auto; margin-right: auto; }
+.logos-bonus { justify-content: center; }
+.bl-moutarde .txt { left: 8%; right: 12%; }
+.grappe { width: min(100% - 220px, 1060px); }
+.grappe-zone .perso-grappe { position: absolute; left: -6vw; top: 22%; width: clamp(220px, 25vw, 380px); z-index: 0; rotate: 0deg; }
+@media (max-width: 1100px) { .grappe { width: min(100%, 1060px); } .grappe-zone .perso-grappe { width: 180px; left: -70px; top: 2%; } }
+@media (max-width: 760px) { .grappe-zone .perso-grappe { display: none; } }
+@media (min-width: 1101px) { .grappe-zone .perso-grappe { left: -8vw; top: 26%; width: clamp(220px, 21vw, 330px); } }
+@media (min-width: 1101px) { .grappe-zone .perso-grappe { --w: clamp(220px, 21vw, 330px); width: var(--w); left: calc((100% - min(100% - 220px, 1060px)) / 2 - var(--w)); } }
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tarifs · Les petites Fivoises</title>
+<meta name="claude:search" content="Page des tarifs d’un atelier de couture : tableaux de prix par prestation et réductions du Bonus Réparation, confection sur devis.">
+<meta name="description" content="Tarifs des petites Fivoises : ourlets, reprises, fermetures, réparations et doublures, avec le Bonus Réparation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Carlito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header" id="header">
+  <div class="wrap header-in">
+    <a class="logo" href="index.html" aria-label="Les petites Fivoises, accueil">
+      <img class="logo-clair" src="img/logo-noir.png" alt="" width="68" height="66">
+      <img class="logo-sombre" src="img/logo-blanc.png" alt="" width="68" height="66">
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <ul><li><a class="lien" href="index.html">Accueil</a></li><li><a class="lien" href="atelier.html">L’atelier</a></li><li class="sous"><button class="lien" aria-expanded="false" aria-haspopup="true" aria-controls="sm-services">Nos services <span class="chevron" aria-hidden="true">▾</span></button><ul class="sous-menu" id="sm-services"><li><a href="retouches.html">Retouches</a></li><li><a href="reparation.html">Réparation &amp; Bonus Réparation</a></li><li><a href="confection.html">Confection sur mesure</a></li></ul></li><li><a class="lien" href="tarifs.html" aria-current="page">Tarifs</a></li><li><a class="lien" href="boutique.html">Boutique</a></li></ul>
+      <a class="btn btn-orange-plein" href="contact.html">Prendre rendez-vous</a>
+      <div class="nav-reseaux">
+        <a href="https://www.facebook.com/lespetitesfivoises/" aria-label="Facebook des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/></svg></a>
+        <a href="https://www.instagram.com/lespetitesfivoises/" aria-label="Instagram des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="hero" aria-label="Photos de l’atelier">
+  <figure><img src="img/justine-machine.jpg" alt="Justine coud à la machine" data-vitesse="-0.06"></figure>
+  <figure><img src="img/jean-zip.jpg" alt="Réparation d’un jean" data-vitesse="0.06"></figure>
+</section>
+<section class="zone-bulles" aria-labelledby="titre">
+  <div class="wrap" style="position:relative">
+    <img class="perso-intro apparait" src="img/perso-couettes-noir-plein.png" alt="" aria-hidden="true" width="420" height="356" data-vitesse="-0.06">
+    <div class="bulle intro b-moutarde queue-hg apparait">
+      <p class="baseline">Tarifs 2025</p>
+      <h1 id="titre">Des prix clairs, affichés</h1>
+      <p class="sous-ligne">Le prix final dépend du vêtement et de la matière : il est confirmé à l’atelier, avant de commencer.</p>
+      
+    </div>
+  </div>
+</section>
+<section class="section" style="padding-top:8px" aria-label="Grille des tarifs"><div class="wrap">
+  <div class="tarif-bloc apparait"><h3>Ourlets</h3><table class="tarifs-table"><colgroup><col style="width:58%"><col style="width:24%"><col style="width:18%"></colgroup><thead><tr><th scope="col">Prestation</th><th scope="col">Prix</th><th scope="col">Bonus Réparation</th></tr></thead><tbody><tr><td>Pantalon / short large, fluide, à ourlet invisible, fente, revers</td><td class="prix">à partir de 20 €</td><td class="bonus vide">—</td></tr><tr><td>Ourlet de rideau (selon longueur et matière)</td><td class="prix">15 € le mètre piqué</td><td class="bonus vide">—</td></tr></tbody></table></div><div class="tarif-bloc apparait"><h3>Reprises de largeur (taille, ceinture)</h3><table class="tarifs-table"><colgroup><col style="width:58%"><col style="width:24%"><col style="width:18%"></colgroup><thead><tr><th scope="col">Prestation</th><th scope="col">Prix</th><th scope="col">Bonus Réparation</th></tr></thead><tbody><tr><td>Pantalon, jupe, short…</td><td class="prix">à partir de 52,50 €</td><td class="bonus vide">—</td></tr></tbody></table></div><div class="tarif-bloc apparait"><h3>Fermetures</h3><table class="tarifs-table"><colgroup><col style="width:58%"><col style="width:24%"><col style="width:18%"></colgroup><thead><tr><th scope="col">Prestation</th><th scope="col">Prix</th><th scope="col">Bonus Réparation</th></tr></thead><tbody><tr><td>Zip de moins de 20 cm</td><td class="prix">à partir de 25 €</td><td class="bonus">− 8 €</td></tr><tr><td>Zip de plus de 20 cm</td><td class="prix">à partir de 30 €</td><td class="bonus">− 15 €</td></tr><tr><td>Zip de manteau</td><td class="prix">à partir de 60 €</td><td class="bonus">− 15 €</td></tr></tbody></table></div><div class="tarif-bloc apparait"><h3>Trous, accrocs, déchirures</h3><table class="tarifs-table"><colgroup><col style="width:58%"><col style="width:24%"><col style="width:18%"></colgroup><thead><tr><th scope="col">Prestation</th><th scope="col">Prix</th><th scope="col">Bonus Réparation</th></tr></thead><tbody><tr><td>Entrejambe de jean, coudes, genoux et autres</td><td class="prix">à partir de 15 €</td><td class="bonus">− 7 €</td></tr></tbody></table></div><div class="tarif-bloc apparait"><h3>Coutures défaites</h3><table class="tarifs-table"><colgroup><col style="width:58%"><col style="width:24%"><col style="width:18%"></colgroup><thead><tr><th scope="col">Prestation</th><th scope="col">Prix</th><th scope="col">Bonus Réparation</th></tr></thead><tbody><tr><td>Tout vêtement, doublé ou non</td><td class="prix">à partir de 12 €</td><td class="bonus">− 6 €</td></tr></tbody></table></div><div class="tarif-bloc apparait"><h3>Changements de doublure</h3><table class="tarifs-table"><colgroup><col style="width:58%"><col style="width:24%"><col style="width:18%"></colgroup><thead><tr><th scope="col">Prestation</th><th scope="col">Prix</th><th scope="col">Bonus Réparation</th></tr></thead><tbody><tr><td>Simple ou complexe</td><td class="prix">à partir de 60 €</td><td class="bonus vide">—</td></tr></tbody></table></div>
+  <p class="mention">Bonus Réparation : montant déduit directement de votre facture pour les réparations éligibles (dispositif <a href="https://refashion.fr/bonus-reparation">Re_fashion</a>). Tarifs 2025 donnés à titre indicatif : le prix dépend du vêtement et de la matière, il est confirmé à l’atelier.</p>
+</div></section>
+<section class="scinde inverse" aria-label="Et la confection ?"><div class="panneau p-lilas">
+    <span class="anneau" aria-hidden="true" style="width:180px;height:180px;border-width:30px;right:-70px;top:-70px" data-vitesse="-0.1"></span>
+    <h2 class="apparait">Et la confection ?</h2>
+    <ul class="liste cascade"><li>Sur devis : chaque projet est étudié au cas par cas.</li><li>Le devis est établi à l’atelier, après la prise de mesures.</li></ul>
+    
+    <div class="actions"><a class="btn btn-plein" href="confection.html">La confection</a></div>
+    
+  </div><figure><img src="img/flyer.jpg" alt="Flyer des tarifs 2025 des petites Fivoises" loading="lazy" data-vitesse="0.05"><img class="perso-coin" src="img/perso-frange-vert-plein.png" alt="" aria-hidden="true" width="420" height="356" data-vitesse="-0.08"></figure></section>
+</main>
+<footer class="footer">
+  <span class="footer-anneau" aria-hidden="true" data-vitesse="-0.08"></span>
+  <div class="wrap">
+    <div class="footer-in">
+      <div class="footer-marque">
+        <a class="footer-logo" href="index.html" aria-label="Les petites Fivoises, accueil"><img src="img/logo-noir.png" alt="" width="160" height="155" loading="lazy"></a>
+        <p>Retouche, réparation et confection sur mesure, à Fives, Lille.</p>
+      </div>
+      <nav aria-label="Plan du site"><h3>Navigation</h3><ul><li><a href="index.html">Accueil</a></li><li><a href="atelier.html">L’atelier</a></li><li><a href="tarifs.html">Tarifs</a></li><li><a href="boutique.html">Boutique</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+      <nav aria-label="Nos services"><h3>Nos services</h3><ul><li><a href="retouches.html">Retouches</a></li><li><a href="reparation.html">Réparation &amp; Bonus Réparation</a></li><li><a href="confection.html">Confection sur mesure</a></li></ul></nav>
+      <div>
+        <h3>Contact</h3>
+        <address>
+          <span>19 passage de l’Internationale<br>Bâtiment La Loco, 59800 Lille</span>
+          <span>Sur rendez-vous, du mercredi au vendredi, 10 h – 18 h</span>
+          <a href="mailto:lespetitesfivoises@gmail.com">lespetitesfivoises@gmail.com</a>
+        </address>
+        <div class="reseaux">
+          <a href="https://www.instagram.com/lespetitesfivoises/" aria-label="Instagram des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href="https://www.facebook.com/lespetitesfivoises/" aria-label="Facebook des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bas">
+      <span>© 2026 Les petites Fivoises · Retouche &amp; confection</span>
+      <span><a href="mentions-legales.html">Mentions légales</a> · Création : <a href="https://belletramestudio.com">Belle Trame Studio</a></span>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L’atelier · Les petites Fivoises</title>
+<meta name="claude:search" content="Page de présentation d’un atelier de couture : les couturières, l’histoire du logo aux trois visages, les engagements et les points de vente. Bulles colorées et blocs photo et texte.">
+<meta name="description" content="L’atelier Les petites Fivoises à Fives, Lille : deux couturières professionnelles, des créations depuis 2020 et un logo plein d’histoire.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Carlito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header" id="header">
+  <div class="wrap header-in">
+    <a class="logo" href="index.html" aria-label="Les petites Fivoises, accueil">
+      <img class="logo-clair" src="img/logo-noir.png" alt="" width="68" height="66">
+      <img class="logo-sombre" src="img/logo-blanc.png" alt="" width="68" height="66">
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <ul><li><a class="lien" href="index.html">Accueil</a></li><li><a class="lien" href="atelier.html" aria-current="page">L’atelier</a></li><li class="sous"><button class="lien" aria-expanded="false" aria-haspopup="true" aria-controls="sm-services">Nos services <span class="chevron" aria-hidden="true">▾</span></button><ul class="sous-menu" id="sm-services"><li><a href="retouches.html">Retouches</a></li><li><a href="reparation.html">Réparation &amp; Bonus Réparation</a></li><li><a href="confection.html">Confection sur mesure</a></li></ul></li><li><a class="lien" href="tarifs.html">Tarifs</a></li><li><a class="lien" href="boutique.html">Boutique</a></li></ul>
+      <a class="btn btn-orange-plein" href="contact.html">Prendre rendez-vous</a>
+      <div class="nav-reseaux">
+        <a href="https://www.facebook.com/lespetitesfivoises/" aria-label="Facebook des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/></svg></a>
+        <a href="https://www.instagram.com/lespetitesfivoises/" aria-label="Instagram des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="hero" aria-label="Photos de l’atelier">
+  <figure><img src="img/atelier.jpg" alt="L’atelier : machine à coudre, étagères de tissus et mannequins" data-vitesse="-0.06"></figure>
+  <figure><img src="img/justine-machine.jpg" alt="Justine coud à la machine" data-vitesse="0.06"></figure>
+</section>
+<section class="zone-bulles" aria-labelledby="titre">
+  <div class="wrap" style="position:relative">
+    <img class="perso-intro apparait" src="img/perso-frange-noir-plein.png" alt="" aria-hidden="true" width="420" height="356" data-vitesse="-0.06">
+    <div class="bulle intro b-lilas queue-hg apparait">
+      <p class="baseline">L’atelier</p>
+      <h1 id="titre">Deux couturières, un atelier, un quartier</h1>
+      <p class="sous-ligne">Les petites Fivoises, c’est un atelier de couture professionnelle installé au bâtiment La Loco, à Fives.</p>
+      
+    </div>
+  </div>
+</section>
+<section class="scinde" aria-label="Qui sommes-nous ?"><figure><img src="img/justine-patron.jpg" alt="Justine trace un patron à l’atelier" loading="lazy" data-vitesse="0.05"><img class="perso-coin" src="img/perso-carre-vert-plein.png" alt="" aria-hidden="true" width="420" height="356" data-vitesse="-0.08"></figure><div class="panneau p-lilas">
+    <span class="anneau" aria-hidden="true" style="width:180px;height:180px;border-width:30px;right:-70px;top:-70px" data-vitesse="-0.1"></span>
+    <h2 class="apparait">Qui sommes-nous ?</h2>
+    <ul class="liste cascade"><li>Justine a obtenu en 2018 le diplôme de fabricant de vêtement sur mesure.</li><li>Avec Virginie, couturière professionnelle, elle retouche, répare et confectionne sur rendez-vous.</li><li>Depuis 2020, l’atelier crée aussi ses accessoires et vêtements pour bébés, enfants et adultes.</li></ul>
+    
+    <div class="actions"><a class="btn" href="boutique.html">Nos créations</a></div>
+    
+  </div></section>
+<section class="section" aria-labelledby="t-logo"><div class="wrap">
+  <div class="intro-texte apparait"><p class="baseline">Le logo</p><h2 id="t-logo">Trois visages, une histoire</h2></div>
+  <div class="cartes">
+    <div class="carte apparait"><h3>Une famille</h3><p>Les trois têtes de filles du logo représentent les trois filles de Justine, cœur de sa vie.</p></div>
+    <div class="carte apparait"><h3>Un quartier</h3><p>Le nom rend hommage à Fives, le quartier où elles ont grandi.</p></div>
+    <div class="carte apparait"><h3>Un atelier</h3><p>Une identité chaleureuse et authentique, à l’image de l’atelier.</p></div>
+  </div>
+</div></section>
+<section class="scinde inverse" aria-label="Nos engagements"><div class="panneau p-vert">
+    <span class="anneau" aria-hidden="true" style="width:180px;height:180px;border-width:30px;right:-70px;top:-70px" data-vitesse="-0.1"></span>
+    <h2 class="apparait">Nos engagements</h2>
+    <ul class="liste cascade"><li>Réparer plutôt que jeter, avec le label Re_fashion.</li><li>Prendre le temps de vous écouter et de vous conseiller.</li><li>Coudre avec soin, des finitions professionnelles.</li><li>Créer local, dans notre atelier de Fives.</li></ul>
+    
+    <div class="actions"><a class="btn" href="https://cal.com/lespetitesfivoises" target="_blank" rel="noopener">Prendre rendez-vous</a></div>
+    
+  </div><figure><img src="img/cape.jpg" alt="Cape noire à col claudine blanc, confectionnée par l’atelier" loading="lazy" data-vitesse="0.05"><img class="perso-coin" src="img/perso-couettes-vert-plein.png" alt="" aria-hidden="true" width="420" height="356" data-vitesse="-0.08"></figure></section>
+</main>
+<footer class="footer">
+  <span class="footer-anneau" aria-hidden="true" data-vitesse="-0.08"></span>
+  <div class="wrap">
+    <div class="footer-in">
+      <div class="footer-marque">
+        <a class="footer-logo" href="index.html" aria-label="Les petites Fivoises, accueil"><img src="img/logo-noir.png" alt="" width="160" height="155" loading="lazy"></a>
+        <p>Retouche, réparation et confection sur mesure, à Fives, Lille.</p>
+      </div>
+      <nav aria-label="Plan du site"><h3>Navigation</h3><ul><li><a href="index.html">Accueil</a></li><li><a href="atelier.html">L’atelier</a></li><li><a href="tarifs.html">Tarifs</a></li><li><a href="boutique.html">Boutique</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+      <nav aria-label="Nos services"><h3>Nos services</h3><ul><li><a href="retouches.html">Retouches</a></li><li><a href="reparation.html">Réparation &amp; Bonus Réparation</a></li><li><a href="confection.html">Confection sur mesure</a></li></ul></nav>
+      <div>
+        <h3>Contact</h3>
+        <address>
+          <span>19 passage de l’Internationale<br>Bâtiment La Loco, 59800 Lille</span>
+          <span>Sur rendez-vous, du mercredi au vendredi, 10 h – 18 h</span>
+          <a href="mailto:lespetitesfivoises@gmail.com">lespetitesfivoises@gmail.com</a>
+        </address>
+        <div class="reseaux">
+          <a href="https://www.instagram.com/lespetitesfivoises/" aria-label="Instagram des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href="https://www.facebook.com/lespetitesfivoises/" aria-label="Facebook des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bas">
+      <span>© 2026 Les petites Fivoises · Retouche &amp; confection</span>
+      <span><a href="mentions-legales.html">Mentions légales</a> · Création : <a href="https://belletramestudio.com">Belle Trame Studio</a></span>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boutique · Les petites Fivoises</title>
+<meta name="claude:search" content="Page boutique d’un atelier de couture : créations pour bébés, enfants et adultes avec leurs prix, carte cadeau et points de vente.">
+<meta name="description" content="Les créations des petites Fivoises : chèches, bavoirs, capes de bain, jupes et carte cadeau, cousus à l’atelier de Fives.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Carlito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header" id="header">
+  <div class="wrap header-in">
+    <a class="logo" href="index.html" aria-label="Les petites Fivoises, accueil">
+      <img class="logo-clair" src="img/logo-noir.png" alt="" width="68" height="66">
+      <img class="logo-sombre" src="img/logo-blanc.png" alt="" width="68" height="66">
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <ul><li><a class="lien" href="index.html">Accueil</a></li><li><a class="lien" href="atelier.html">L’atelier</a></li><li class="sous"><button class="lien" aria-expanded="false" aria-haspopup="true" aria-controls="sm-services">Nos services <span class="chevron" aria-hidden="true">▾</span></button><ul class="sous-menu" id="sm-services"><li><a href="retouches.html">Retouches</a></li><li><a href="reparation.html">Réparation &amp; Bonus Réparation</a></li><li><a href="confection.html">Confection sur mesure</a></li></ul></li><li><a class="lien" href="tarifs.html">Tarifs</a></li><li><a class="lien" href="boutique.html" aria-current="page">Boutique</a></li></ul>
+      <a class="btn btn-orange-plein" href="contact.html">Prendre rendez-vous</a>
+      <div class="nav-reseaux">
+        <a href="https://www.facebook.com/lespetitesfivoises/" aria-label="Facebook des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/></svg></a>
+        <a href="https://www.instagram.com/lespetitesfivoises/" aria-label="Instagram des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="hero" aria-label="Photos de l’atelier">
+  <figure><img src="img/carte-cadeau.jpg" alt="Carte cadeau des petites Fivoises sur une enveloppe kraft" data-vitesse="-0.06"></figure>
+  <figure><img src="img/cape.jpg" alt="Cape confectionnée par l’atelier" data-vitesse="0.06"></figure>
+</section>
+<section class="zone-bulles" aria-labelledby="titre">
+  <div class="wrap" style="position:relative">
+    <img class="perso-intro apparait" src="img/perso-carre-noir-plein.png" alt="" aria-hidden="true" width="420" height="356" data-vitesse="-0.06">
+    <div class="bulle intro b-orange queue-hg apparait">
+      <p class="baseline">La boutique</p>
+      <h1 id="titre">Nos créations, cousues à l’atelier</h1>
+      <p class="sous-ligne">Accessoires et vêtements pour bébés, enfants et adultes. Livraison offerte dès 100 €, ou retrait à l’atelier sur rendez-vous.</p>
+      <div class="actions" style="justify-content:center"><a class="btn btn-plein" href="https://lespetitesfivoises.fr/leshop/">Commander en ligne</a></div>
+    </div>
+  </div>
+</section>
+<section class="section" style="padding-top:24px" aria-label="Nos créations"><div class="wrap">
+  <div class="cartes">
+    <div class="carte apparait"><h3>Bébé</h3><ul class="produits"><li><span>Capes de bain</span><span>45 €</span></li><li><span>Bavoirs triangle</span><span>20 €</span></li><li><span>Bavoirs foulard à pressions</span><span>20 €</span></li><li><span>Couverture chaude en coton</span><span>59 €</span></li></ul></div>
+    <div class="carte apparait"><h3>Enfant</h3><ul class="produits"><li><span>Chèches en double gaze</span><span>25 €</span></li><li><span>Chèche en flanelle de coton</span><span>25 €</span></li></ul><p>Rose, jaune, rouille, prune, vert canard, camel… avec ou sans paillettes.</p></div>
+    <div class="carte apparait"><h3>Adulte</h3><ul class="produits"><li><span>Chèches en double gaze</span><span>40 €</span></li><li><span>Jupe boutonnée Léa</span><span>55 €</span></li><li><span>Jupe boutonnée courte Léa</span><span>49 €</span></li><li><span>Jupes longues fluides</span><span>49 €</span></li></ul></div>
+  </div>
+  <p class="mention">Prix relevés sur la boutique en ligne ; les stocks et les coloris évoluent.</p>
+</div></section>
+<section class="scinde inverse" aria-label="Envie d’offrir ?"><div class="panneau p-moutarde">
+    <span class="anneau" aria-hidden="true" style="width:180px;height:180px;border-width:30px;right:-70px;top:-70px" data-vitesse="-0.1"></span>
+    <h2 class="apparait">Envie d’offrir ?</h2>
+    <ul class="liste cascade"><li>La carte cadeau, de 25 € à 150 €, pour une retouche ou une création.</li><li>Le lot de 3 chouchous, à 15 €.</li><li>En boutique aussi : L’Etiquette à Fives, Le Grand Bassin à Roubaix, Bulle Boutique à Lambersart.</li></ul>
+    
+    <div class="actions"><a class="btn btn-plein" href="https://lespetitesfivoises.fr/leshop/">Voir la boutique en ligne</a></div>
+    
+  </div><figure><img src="img/carte-cadeau.jpg" alt="Carte cadeau des petites Fivoises" loading="lazy" data-vitesse="0.05"><img class="perso-coin" src="img/perso-frange-vert-plein.png" alt="" aria-hidden="true" width="420" height="356" data-vitesse="-0.08"></figure></section>
+</main>
+<footer class="footer">
+  <span class="footer-anneau" aria-hidden="true" data-vitesse="-0.08"></span>
+  <div class="wrap">
+    <div class="footer-in">
+      <div class="footer-marque">
+        <a class="footer-logo" href="index.html" aria-label="Les petites Fivoises, accueil"><img src="img/logo-noir.png" alt="" width="160" height="155" loading="lazy"></a>
+        <p>Retouche, réparation et confection sur mesure, à Fives, Lille.</p>
+      </div>
+      <nav aria-label="Plan du site"><h3>Navigation</h3><ul><li><a href="index.html">Accueil</a></li><li><a href="atelier.html">L’atelier</a></li><li><a href="tarifs.html">Tarifs</a></li><li><a href="boutique.html">Boutique</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+      <nav aria-label="Nos services"><h3>Nos services</h3><ul><li><a href="retouches.html">Retouches</a></li><li><a href="reparation.html">Réparation &amp; Bonus Réparation</a></li><li><a href="confection.html">Confection sur mesure</a></li></ul></nav>
+      <div>
+        <h3>Contact</h3>
+        <address>
+          <span>19 passage de l’Internationale<br>Bâtiment La Loco, 59800 Lille</span>
+          <span>Sur rendez-vous, du mercredi au vendredi, 10 h – 18 h</span>
+          <a href="mailto:lespetitesfivoises@gmail.com">lespetitesfivoises@gmail.com</a>
+        </address>
+        <div class="reseaux">
+          <a href="https://www.instagram.com/lespetitesfivoises/" aria-label="Instagram des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href="https://www.facebook.com/lespetitesfivoises/" aria-label="Facebook des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bas">
+      <span>© 2026 Les petites Fivoises · Retouche &amp; confection</span>
+      <span><a href="mentions-legales.html">Mentions légales</a> · Création : <a href="https://belletramestudio.com">Belle Trame Studio</a></span>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confection sur mesure · Les petites Fivoises</title>
+<meta name="claude:search" content="Page de service d’un atelier de couture consacrée à la confection sur mesure : bulles colorées, photo de cape, étapes du projet et cartes de prestations.">
+<meta name="description" content="Confection sur mesure à Lille Fives : tenues de cérémonie, vêtements du quotidien, transformations, sur devis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Carlito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header" id="header">
+  <div class="wrap header-in">
+    <a class="logo" href="index.html" aria-label="Les petites Fivoises, accueil">
+      <img class="logo-clair" src="img/logo-noir.png" alt="" width="68" height="66">
+      <img class="logo-sombre" src="img/logo-blanc.png" alt="" width="68" height="66">
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <ul><li><a class="lien" href="index.html">Accueil</a></li><li><a class="lien" href="atelier.html">L’atelier</a></li><li class="sous"><button class="lien" aria-expanded="false" aria-haspopup="true" aria-controls="sm-services">Nos services <span class="chevron" aria-hidden="true">▾</span></button><ul class="sous-menu" id="sm-services"><li><a href="retouches.html">Retouches</a></li><li><a href="reparation.html">Réparation &amp; Bonus Réparation</a></li><li><a href="confection.html" aria-current="page">Confection sur mesure</a></li></ul></li><li><a class="lien" href="tarifs.html">Tarifs</a></li><li><a class="lien" href="boutique.html">Boutique</a></li></ul>
+      <a class="btn btn-orange-plein" href="contact.html">Prendre rendez-vous</a>
+      <div class="nav-reseaux">
+        <a href="https://www.facebook.com/lespetitesfivoises/" aria-label="Facebook des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/></svg></a>
+        <a href="https://www.instagram.com/lespetitesfivoises/" aria-label="Instagram des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="hero" aria-label="Photos de l’atelier">
+  <figure><img src="img/cape.jpg" alt="Cape noire à col claudine blanc, confectionnée sur mesure" data-vitesse="-0.06"></figure>
+  <figure><img src="img/justine-patron.jpg" alt="Justine trace un patron" data-vitesse="0.06"></figure>
+</section>
+<section class="zone-bulles" aria-labelledby="titre">
+  <div class="wrap" style="position:relative">
+    <img class="perso-intro apparait" src="img/perso-carre-noir-plein.png" alt="" aria-hidden="true" width="420" height="356" data-vitesse="-0.06">
+    <div class="bulle intro b-lilas queue-hg apparait">
+      <p class="baseline">Nos services</p>
+      <h1 id="titre">Confection : de l’idée à la pièce finie</h1>
+      <p class="sous-ligne">Tenues de cérémonie ou du quotidien : chaque projet est étudié au cas par cas, sur devis.</p>
+      <div class="actions" style="justify-content:center"><a class="btn btn-plein" href="contact.html">Parler de mon projet</a></div>
+    </div>
+  </div>
+</section>
+<section class="section" style="padding-top:24px" aria-labelledby="t-conf"><div class="wrap">
+  <div class="intro-texte apparait"><h2 id="t-conf">Ce que l’on confectionne</h2></div>
+  <div class="cartes">
+    <div class="carte apparait"><h3>Cérémonie</h3><p>Tenues sur mesure, capes et accessoires pour mariages, baptêmes et fêtes.</p></div>
+    <div class="carte apparait"><h3>Quotidien</h3><p>Jupes, robes, hauts : des pièces qui vous ressemblent, à vos mesures.</p></div>
+    <div class="carte apparait"><h3>Transformation</h3><p>Une seconde vie pour un vêtement existant, comme le duffle-coat de Sophie.</p></div>
+  </div>
+</div></section>
+<section class="scinde inverse" aria-label="Votre projet en trois temps"><div class="panneau p-moutarde">
+    <span class="anneau" aria-hidden="true" style="width:180px;height:180px;border-width:30px;right:-70px;top:-70px" data-vitesse="-0.1"></span>
+    <h2 class="apparait">Votre projet en trois temps</h2>
+    <ul class="liste cascade"><li>On en parle : vous venez avec une idée, une photo ou un tissu.</li><li>On mesure : on prend vos mesures et on vous propose un devis.</li><li>On essaie : on coud, vous essayez, on ajuste jusqu’à la pièce finie.</li></ul>
+    
+    <div class="actions"><a class="btn btn-plein" href="contact.html">Demander un devis</a></div>
+    
+  </div><figure><img src="img/atelier.jpg" alt="L’atelier, avec sa machine à coudre et ses mannequins" loading="lazy" data-vitesse="0.05"><img class="perso-coin" src="img/perso-couettes-vert-plein.png" alt="" aria-hidden="true" width="420" height="356" data-vitesse="-0.08"></figure></section>
+</main>
+<footer class="footer">
+  <span class="footer-anneau" aria-hidden="true" data-vitesse="-0.08"></span>
+  <div class="wrap">
+    <div class="footer-in">
+      <div class="footer-marque">
+        <a class="footer-logo" href="index.html" aria-label="Les petites Fivoises, accueil"><img src="img/logo-noir.png" alt="" width="160" height="155" loading="lazy"></a>
+        <p>Retouche, réparation et confection sur mesure, à Fives, Lille.</p>
+      </div>
+      <nav aria-label="Plan du site"><h3>Navigation</h3><ul><li><a href="index.html">Accueil</a></li><li><a href="atelier.html">L’atelier</a></li><li><a href="tarifs.html">Tarifs</a></li><li><a href="boutique.html">Boutique</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+      <nav aria-label="Nos services"><h3>Nos services</h3><ul><li><a href="retouches.html">Retouches</a></li><li><a href="reparation.html">Réparation &amp; Bonus Réparation</a></li><li><a href="confection.html">Confection sur mesure</a></li></ul></nav>
+      <div>
+        <h3>Contact</h3>
+        <address>
+          <span>19 passage de l’Internationale<br>Bâtiment La Loco, 59800 Lille</span>
+          <span>Sur rendez-vous, du mercredi au vendredi, 10 h – 18 h</span>
+          <a href="mailto:lespetitesfivoises@gmail.com">lespetitesfivoises@gmail.com</a>
+        </address>
+        <div class="reseaux">
+          <a href="https://www.instagram.com/lespetitesfivoises/" aria-label="Instagram des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href="https://www.facebook.com/lespetitesfivoises/" aria-label="Facebook des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bas">
+      <span>© 2026 Les petites Fivoises · Retouche &amp; confection</span>
+      <span><a href="mentions-legales.html">Mentions légales</a> · Création : <a href="https://belletramestudio.com">Belle Trame Studio</a></span>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prendre rendez-vous · Les petites Fivoises</title>
+<meta name="claude:search" content="Page de contact et de prise de rendez-vous d’un atelier de couture : bulles d’infos pratiques, bouton de réservation et formulaire.">
+<meta name="description" content="Prendre rendez-vous à l’atelier Les petites Fivoises, 19 passage de l’Internationale, Lille Fives.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Carlito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header" id="header">
+  <div class="wrap header-in">
+    <a class="logo" href="index.html" aria-label="Les petites Fivoises, accueil">
+      <img class="logo-clair" src="img/logo-noir.png" alt="" width="68" height="66">
+      <img class="logo-sombre" src="img/logo-blanc.png" alt="" width="68" height="66">
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <ul><li><a class="lien" href="index.html">Accueil</a></li><li><a class="lien" href="atelier.html">L’atelier</a></li><li class="sous"><button class="lien" aria-expanded="false" aria-haspopup="true" aria-controls="sm-services">Nos services <span class="chevron" aria-hidden="true">▾</span></button><ul class="sous-menu" id="sm-services"><li><a href="retouches.html">Retouches</a></li><li><a href="reparation.html">Réparation &amp; Bonus Réparation</a></li><li><a href="confection.html">Confection sur mesure</a></li></ul></li><li><a class="lien" href="tarifs.html">Tarifs</a></li><li><a class="lien" href="boutique.html">Boutique</a></li></ul>
+      <a class="btn btn-orange-plein" href="contact.html" aria-current="page">Prendre rendez-vous</a>
+      <div class="nav-reseaux">
+        <a href="https://www.facebook.com/lespetitesfivoises/" aria-label="Facebook des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/></svg></a>
+        <a href="https://www.instagram.com/lespetitesfivoises/" aria-label="Instagram des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="hero" aria-label="Photos de l’atelier">
+  <figure><img src="img/atelier.jpg" alt="L’atelier de couture" data-vitesse="-0.06"></figure>
+  <figure><img src="img/justine-patron.jpg" alt="Justine à la table de coupe" data-vitesse="0.06"></figure>
+</section>
+<section class="zone-bulles" aria-labelledby="titre">
+  <div class="wrap" style="position:relative">
+    <img class="perso-intro apparait" src="img/perso-carre-noir-plein.png" alt="" aria-hidden="true" width="420" height="356" data-vitesse="-0.06">
+    <div class="bulle intro b-lilas queue-hg apparait">
+      <p class="baseline">Contact</p>
+      <h1 id="titre">On se rencontre à l’atelier ?</h1>
+      <p class="sous-ligne">Retouches, réparations et confection se font sur rendez-vous, du mercredi au vendredi, de 10 h à 18 h.</p>
+      <div class="actions" style="justify-content:center"><a class="btn btn-plein" href="https://cal.com/lespetitesfivoises" target="_blank" rel="noopener">Prendre rendez-vous</a></div>
+    </div>
+  </div>
+</section>
+<section class="section" style="padding-top:24px" aria-labelledby="t-form"><div class="wrap contact-grille">
+  <div class="apparait">
+    <h2 id="t-form">Une question ? Écrivez-nous</h2>
+    <form class="form" data-form novalidate style="margin-top:28px">
+      <div class="rang"><label for="nom">Nom *<input id="nom" name="nom" autocomplete="name" required></label><label for="email">E-mail *<input id="email" name="email" type="email" autocomplete="email" required></label></div>
+      <label for="sujet">Sujet *<select id="sujet" name="sujet" required><option value="">Choisir…</option><option>Retouche</option><option>Réparation et Bonus Réparation</option><option>Confection sur mesure</option><option>Boutique ou carte cadeau</option><option>Autre question</option></select></label>
+      <label for="message">Message *<textarea id="message" name="message" required minlength="10"></textarea></label>
+      <label class="case" for="rgpd"><input id="rgpd" name="rgpd" type="checkbox" required> J’accepte que mes informations soient utilisées pour répondre à ma demande.</label>
+      <div><button class="btn btn-plein" type="submit">Envoyer</button></div>
+      <p class="etat" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+  <div class="bulles">
+    <div class="bulle b-moutarde queue-bg apparait"><h3>L’atelier</h3><p>19 passage de l’Internationale<br>Bâtiment La Loco, 59800 Lille (Fives)</p></div>
+    <div class="bulle b-orange queue-bd apparait"><h3>Sur rendez-vous</h3><p>Du mercredi au vendredi, de 10 h à 18 h.<br>lespetitesfivoises@gmail.com</p></div>
+  </div>
+</div></section>
+</main>
+<footer class="footer">
+  <span class="footer-anneau" aria-hidden="true" data-vitesse="-0.08"></span>
+  <div class="wrap">
+    <div class="footer-in">
+      <div class="footer-marque">
+        <a class="footer-logo" href="index.html" aria-label="Les petites Fivoises, accueil"><img src="img/logo-noir.png" alt="" width="160" height="155" loading="lazy"></a>
+        <p>Retouche, réparation et confection sur mesure, à Fives, Lille.</p>
+      </div>
+      <nav aria-label="Plan du site"><h3>Navigation</h3><ul><li><a href="index.html">Accueil</a></li><li><a href="atelier.html">L’atelier</a></li><li><a href="tarifs.html">Tarifs</a></li><li><a href="boutique.html">Boutique</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+      <nav aria-label="Nos services"><h3>Nos services</h3><ul><li><a href="retouches.html">Retouches</a></li><li><a href="reparation.html">Réparation &amp; Bonus Réparation</a></li><li><a href="confection.html">Confection sur mesure</a></li></ul></nav>
+      <div>
+        <h3>Contact</h3>
+        <address>
+          <span>19 passage de l’Internationale<br>Bâtiment La Loco, 59800 Lille</span>
+          <span>Sur rendez-vous, du mercredi au vendredi, 10 h – 18 h</span>
+          <a href="mailto:lespetitesfivoises@gmail.com">lespetitesfivoises@gmail.com</a>
+        </address>
+        <div class="reseaux">
+          <a href="https://www.instagram.com/lespetitesfivoises/" aria-label="Instagram des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href="https://www.facebook.com/lespetitesfivoises/" aria-label="Facebook des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bas">
+      <span>© 2026 Les petites Fivoises · Retouche &amp; confection</span>
+      <span><a href="mentions-legales.html">Mentions légales</a> · Création : <a href="https://belletramestudio.com">Belle Trame Studio</a></span>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Les petites Fivoises · Retouche &amp; confection à Lille</title>
+<meta name="claude:search" content="Page d’accueil du site vitrine d’un atelier de couture à Lille : deux photos avec le logo blanc, bulles de dialogue colorées qui se superposent, filet pointillé avec ciseaux animés, texte et portrait, diaporama de réalisations sur fond vert, avis clients et pied de page orange.">
+<meta name="description" content="Les petites Fivoises, atelier de couture professionnelle à Lille Fives : retouches, réparations avec Bonus Réparation et confection sur mesure, sur rendez-vous.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Carlito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header" id="header">
+  <div class="wrap header-in">
+    <a class="logo" href="index.html" aria-label="Les petites Fivoises, accueil">
+      <img class="logo-clair" src="img/logo-noir.png" alt="" width="68" height="66">
+      <img class="logo-sombre" src="img/logo-blanc.png" alt="" width="68" height="66">
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <ul><li><a class="lien" href="index.html" aria-current="page">Accueil</a></li><li><a class="lien" href="atelier.html">L’atelier</a></li><li class="sous"><button class="lien" aria-expanded="false" aria-haspopup="true" aria-controls="sm-services">Nos services <span class="chevron" aria-hidden="true">▾</span></button><ul class="sous-menu" id="sm-services"><li><a href="retouches.html">Retouches</a></li><li><a href="reparation.html">Réparation &amp; Bonus Réparation</a></li><li><a href="confection.html">Confection sur mesure</a></li></ul></li><li><a class="lien" href="tarifs.html">Tarifs</a></li><li><a class="lien" href="boutique.html">Boutique</a></li></ul>
+      <a class="btn btn-orange-plein" href="contact.html">Prendre rendez-vous</a>
+      <div class="nav-reseaux">
+        <a href="https://www.facebook.com/lespetitesfivoises/" aria-label="Facebook des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/></svg></a>
+        <a href="https://www.instagram.com/lespetitesfivoises/" aria-label="Instagram des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="hero hero-accueil" aria-label="Photos de l’atelier">
+  <figure><img src="img/woman-create.jpg" alt="Une couturière épingle un patron en papier sur un mannequin de couture" data-vitesse="-0.06"></figure>
+  <figure><img src="img/couturiere-machine.jpg" alt="Une couturière guide un tissu sous le pied de biche de sa machine" data-vitesse="0.06"></figure>
+  <img class="hero-logo" src="img/logo-blanc.png" alt="Les petites Fivoises, retouche et confection" width="260" height="252">
+</section>
+<section class="grappe-zone" aria-labelledby="titre">
+  <span class="anneau anneau-droite" aria-hidden="true" data-vitesse="-0.12"></span>
+  <img class="perso-grappe" src="img/perso-couettes-vert-plein.png" alt="" aria-hidden="true" width="420" height="345">
+  <div class="grappe">
+    <div class="bl bl-lilas">
+      <img class="forme" src="img/bulle-lilas.png" alt="" aria-hidden="true">
+      <div class="txt">
+        <p class="baseline">Retouche &amp; confection à Fives</p>
+        <h1 id="titre">L’atelier où vos vêtements reprennent vie</h1>
+        <p class="sous-ligne">Virginie et Justine, couturières professionnelles, vous reçoivent sur rendez-vous.</p>
+      </div>
+    </div>
+    <div class="bl bl-moutarde">
+      <img class="forme" src="img/bulle-moutarde.png" alt="" aria-hidden="true">
+      <div class="txt">
+        <h2 class="h3">On se voit à l’atelier ?</h2>
+        <p>Du mercredi au vendredi, 10 h – 18 h, à La Loco.</p>
+        <a class="btn btn-sombre-plein" href="https://cal.com/lespetitesfivoises" target="_blank" rel="noopener">Prendre rendez-vous</a>
+      </div>
+    </div>
+    <div class="bl bl-vert">
+      <img class="forme" src="img/bulle-vert.png" alt="" aria-hidden="true">
+      <div class="txt">
+        <h2 class="h3">Une idée de tenue ?</h2>
+        <p>Cérémonie ou quotidien : on étudie votre projet de confection sur mesure, au cas par cas.</p>
+      </div>
+    </div>
+    <div class="bl bl-orange">
+      <img class="forme" src="img/bulle-orange.png" alt="" aria-hidden="true">
+      <div class="txt">
+        <h2 class="h3">Réparer plutôt que jeter ?</h2>
+        <p>Zip cassé, jean troué, doublure fatiguée : le Bonus Réparation est déduit de votre facture.</p>
+        <a class="logos-bonus" href="https://refashion.fr/bonus-reparation" target="_blank" rel="noopener" aria-label="Bonus Réparation, réparateur labellisé Re_fashion (site Re_fashion)">
+          <img src="img/bonus-reparation.png" alt="" width="420" height="230">
+          <img src="img/refashion-reparateur-labellise.png" alt="" width="300" height="300">
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="decoupe" aria-hidden="true">
+  <svg class="ciseaux" viewBox="0 0 64 40"><g class="lame-haut"><path d="M30 20 L62 9" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" fill="none"/><circle cx="14" cy="11" r="8.5" stroke="currentColor" stroke-width="3.2" fill="none"/><path d="M21 15 L30 20" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></g><g class="lame-bas"><path d="M30 20 L62 31" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" fill="none"/><circle cx="14" cy="29" r="8.5" stroke="currentColor" stroke-width="3.2" fill="none"/><path d="M21 25 L30 20" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></g><circle cx="30" cy="20" r="2.4" fill="currentColor"/></svg>
+</div>
+<section class="texte-portrait" aria-labelledby="t-savoir">
+  <div class="tp-texte">
+    <img class="perso-bord" src="img/perso-carre-vert.png" alt="" aria-hidden="true" width="420" height="391" data-vitesse="-0.08">
+    <p class="baseline">Notre savoir-faire</p>
+    <h2 id="t-savoir" class="apparait">Plus qu’un ourlet : des dizaines de savoir-faire !</h2>
+    <p class="chapo apparait">Justine, diplômée fabricante de vêtement sur mesure, et Virginie, couturière professionnelle, prennent soin de vos vêtements comme des leurs.</p>
+    <ul class="liste cascade">
+      <li>Ourlets de pantalon, de jupe et de rideau</li>
+      <li>Reprises de largeur et coutures défaites</li>
+      <li>Fermetures éclair, trous, accrocs et doublures</li>
+      <li>Confection sur mesure, du quotidien à la cérémonie</li>
+    </ul>
+    <div class="actions"><a class="btn btn-plein" href="tarifs.html">Voir les tarifs</a><a class="btn btn-sombre" href="atelier.html">L’atelier</a></div>
+  </div>
+  <figure class="tp-photo"><img src="img/justine-patron.jpg" alt="Portrait de Justine qui trace un patron à l’atelier, un mètre ruban autour du cou" loading="lazy" data-vitesse="0.05"></figure>
+</section>
+<section class="realisations" aria-labelledby="t-reals">
+  <span class="anneau anneau-gauche" aria-hidden="true" data-vitesse="-0.1"></span>
+  <div class="wrap"><div class="intro-texte apparait"><p class="baseline">Réalisations &amp; services</p><h2 id="t-reals">Fait main, à l’atelier</h2></div></div>
+  <div class="defile" tabindex="0" aria-label="Diaporama des réalisations, défilement automatique ; survolez pour le mettre en pause">
+    <div class="piste"><figure class="polaroid" style="--r:-4deg"><img src="img/cape.jpg" alt="Cape à col claudine, confection sur mesure" loading="lazy" width="320" height="380"><figcaption>Confection · cape de cérémonie</figcaption></figure><figure class="polaroid" style="--r:3deg"><img src="img/jean-zip.jpg" alt="Jean brodé dont la fermeture éclair est changée" loading="lazy" width="320" height="380"><figcaption>Réparation · fermeture de jean</figcaption></figure><figure class="polaroid" style="--r:-2deg"><img src="img/justine-machine.jpg" alt="Justine coud à la machine" loading="lazy" width="320" height="380"><figcaption>Retouche · à la machine</figcaption></figure><figure class="polaroid" style="--r:4deg"><img src="img/carte-cadeau.jpg" alt="Carte cadeau des petites Fivoises" loading="lazy" width="320" height="380"><figcaption>Boutique · carte cadeau</figcaption></figure><figure class="polaroid" style="--r:-3deg"><img src="img/atelier.jpg" alt="L’atelier, sa machine et ses mannequins" loading="lazy" width="320" height="380"><figcaption>L’atelier · La Loco, Fives</figcaption></figure><figure class="polaroid" style="--r:2deg"><img src="img/tote-bag.jpg" alt="Tote bag des petites Fivoises" loading="lazy" width="320" height="380"><figcaption>Boutique · tote bag</figcaption></figure><figure class="polaroid" style="--r:-5deg"><img src="img/couturiere-machine.jpg" alt="Mains qui guident un tissu sous le pied de biche" loading="lazy" width="320" height="380"><figcaption>Retouche · couture soignée</figcaption></figure><div class="doublon" aria-hidden="true"><figure class="polaroid" style="--r:-4deg"><img src="img/cape.jpg" alt="" loading="lazy" width="320" height="380"><figcaption>Confection · cape de cérémonie</figcaption></figure><figure class="polaroid" style="--r:3deg"><img src="img/jean-zip.jpg" alt="" loading="lazy" width="320" height="380"><figcaption>Réparation · fermeture de jean</figcaption></figure><figure class="polaroid" style="--r:-2deg"><img src="img/justine-machine.jpg" alt="" loading="lazy" width="320" height="380"><figcaption>Retouche · à la machine</figcaption></figure><figure class="polaroid" style="--r:4deg"><img src="img/carte-cadeau.jpg" alt="" loading="lazy" width="320" height="380"><figcaption>Boutique · carte cadeau</figcaption></figure><figure class="polaroid" style="--r:-3deg"><img src="img/atelier.jpg" alt="" loading="lazy" width="320" height="380"><figcaption>L’atelier · La Loco, Fives</figcaption></figure><figure class="polaroid" style="--r:2deg"><img src="img/tote-bag.jpg" alt="" loading="lazy" width="320" height="380"><figcaption>Boutique · tote bag</figcaption></figure><figure class="polaroid" style="--r:-5deg"><img src="img/couturiere-machine.jpg" alt="" loading="lazy" width="320" height="380"><figcaption>Retouche · couture soignée</figcaption></figure></div></div>
+  </div>
+  <div class="wrap"><div class="intro-texte apparait reals-texte">
+    <p class="grand">Retouches, réparations, confection sur mesure et créations pour toute la famille.</p>
+    <p class="chapo">Chaque pièce est cousue à l’atelier de Fives, avec des finitions professionnelles.</p>
+    <div class="actions" style="justify-content:center"><a class="btn btn-clair" href="retouches.html">Nos services</a><a class="btn btn-clair" href="boutique.html">La boutique</a></div>
+  </div></div>
+</section>
+<section class="avis" aria-labelledby="titre-avis">
+  <span class="anneau" aria-hidden="true" style="width:240px;height:240px;border-width:38px;left:-120px;top:40px" data-vitesse="-0.08"></span>
+  <div class="wrap">
+    <div class="intro-texte apparait"><p class="baseline">Avis clients</p><h2 id="titre-avis">Elles sont reparties ravies</h2></div>
+    <div class="avis-grille">
+      <article class="bulle b-moutarde queue-bg apparait"><p class="quoi">Transformation</p><p class="qui">Sophie</p><p>Ravie de la transformation de son duffle-coat, elle remercie Virginie pour ses idées et ses conseils.</p></article>
+      <article class="bulle b-lilas queue-bg apparait"><p class="quoi">Retouches</p><p class="qui">Bérangère</p><p>Deux jeans repris, un ourlet et une fermeture : un résultat parfait, avec des solutions adaptées.</p></article>
+      <article class="bulle b-orange queue-bd apparait"><p class="quoi">Réparation</p><p class="qui">Gaëlle</p><p>Les doublures de deux vestes réparées, un devis clair et le Bonus Réparation déduit.</p></article>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <span class="footer-anneau" aria-hidden="true" data-vitesse="-0.08"></span>
+  <div class="wrap">
+    <div class="footer-in">
+      <div class="footer-marque">
+        <a class="footer-logo" href="index.html" aria-label="Les petites Fivoises, accueil"><img src="img/logo-noir.png" alt="" width="160" height="155" loading="lazy"></a>
+        <p>Retouche, réparation et confection sur mesure, à Fives, Lille.</p>
+      </div>
+      <nav aria-label="Plan du site"><h3>Navigation</h3><ul><li><a href="index.html">Accueil</a></li><li><a href="atelier.html">L’atelier</a></li><li><a href="tarifs.html">Tarifs</a></li><li><a href="boutique.html">Boutique</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+      <nav aria-label="Nos services"><h3>Nos services</h3><ul><li><a href="retouches.html">Retouches</a></li><li><a href="reparation.html">Réparation &amp; Bonus Réparation</a></li><li><a href="confection.html">Confection sur mesure</a></li></ul></nav>
+      <div>
+        <h3>Contact</h3>
+        <address>
+          <span>19 passage de l’Internationale<br>Bâtiment La Loco, 59800 Lille</span>
+          <span>Sur rendez-vous, du mercredi au vendredi, 10 h – 18 h</span>
+          <a href="mailto:lespetitesfivoises@gmail.com">lespetitesfivoises@gmail.com</a>
+        </address>
+        <div class="reseaux">
+          <a href="https://www.instagram.com/lespetitesfivoises/" aria-label="Instagram des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href="https://www.facebook.com/lespetitesfivoises/" aria-label="Facebook des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bas">
+      <span>© 2026 Les petites Fivoises · Retouche &amp; confection</span>
+      <span><a href="mentions-legales.html">Mentions légales</a> · Création : <a href="https://belletramestudio.com">Belle Trame Studio</a></span>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mentions légales · Les petites Fivoises</title>
+<meta name="claude:search" content="Page de mentions légales d’un site vitrine d’atelier de couture.">
+<meta name="description" content="Mentions légales du site Les petites Fivoises.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Carlito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header" id="header">
+  <div class="wrap header-in">
+    <a class="logo" href="index.html" aria-label="Les petites Fivoises, accueil">
+      <img class="logo-clair" src="img/logo-noir.png" alt="" width="68" height="66">
+      <img class="logo-sombre" src="img/logo-blanc.png" alt="" width="68" height="66">
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <ul><li><a class="lien" href="index.html">Accueil</a></li><li><a class="lien" href="atelier.html">L’atelier</a></li><li class="sous"><button class="lien" aria-expanded="false" aria-haspopup="true" aria-controls="sm-services">Nos services <span class="chevron" aria-hidden="true">▾</span></button><ul class="sous-menu" id="sm-services"><li><a href="retouches.html">Retouches</a></li><li><a href="reparation.html">Réparation &amp; Bonus Réparation</a></li><li><a href="confection.html">Confection sur mesure</a></li></ul></li><li><a class="lien" href="tarifs.html">Tarifs</a></li><li><a class="lien" href="boutique.html">Boutique</a></li></ul>
+      <a class="btn btn-orange-plein" href="contact.html">Prendre rendez-vous</a>
+      <div class="nav-reseaux">
+        <a href="https://www.facebook.com/lespetitesfivoises/" aria-label="Facebook des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/></svg></a>
+        <a href="https://www.instagram.com/lespetitesfivoises/" aria-label="Instagram des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="section"><div class="wrap texte-long">
+  <p class="baseline">Informations légales</p>
+  <h1 style="font-size:clamp(30px,3.4vw,42px)">Mentions légales</h1>
+  <h2>Éditeur du site</h2>
+  <p>Les petites Fivoises, atelier de couture professionnelle. 19 passage de l’Internationale, bâtiment La Loco, 59800 Lille. E-mail : lespetitesfivoises@gmail.com.</p>
+  <p>Forme juridique, responsable de la publication et numéro SIRET : à compléter.</p>
+  <h2>Hébergement</h2>
+  <p>Nom, adresse et téléphone de l’hébergeur : à compléter.</p>
+  <h2>Conception</h2>
+  <p>Identité visuelle et création du site : Belle Trame Studio, belletramestudio.com.</p>
+  <h2>Propriété intellectuelle</h2>
+  <p>Le logo, les illustrations, les photos et les textes de ce site appartiennent aux petites Fivoises ou à leurs auteurs. Toute reproduction sans autorisation est interdite.</p>
+  <h2>Données personnelles</h2>
+  <p>Les informations envoyées via le formulaire servent uniquement à répondre à votre demande. Elles ne sont ni vendues ni cédées. Pour les consulter, les modifier ou les supprimer, écrivez à lespetitesfivoises@gmail.com.</p>
+</div></section>
+</main>
+<footer class="footer">
+  <span class="footer-anneau" aria-hidden="true" data-vitesse="-0.08"></span>
+  <div class="wrap">
+    <div class="footer-in">
+      <div class="footer-marque">
+        <a class="footer-logo" href="index.html" aria-label="Les petites Fivoises, accueil"><img src="img/logo-noir.png" alt="" width="160" height="155" loading="lazy"></a>
+        <p>Retouche, réparation et confection sur mesure, à Fives, Lille.</p>
+      </div>
+      <nav aria-label="Plan du site"><h3>Navigation</h3><ul><li><a href="index.html">Accueil</a></li><li><a href="atelier.html">L’atelier</a></li><li><a href="tarifs.html">Tarifs</a></li><li><a href="boutique.html">Boutique</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+      <nav aria-label="Nos services"><h3>Nos services</h3><ul><li><a href="retouches.html">Retouches</a></li><li><a href="reparation.html">Réparation &amp; Bonus Réparation</a></li><li><a href="confection.html">Confection sur mesure</a></li></ul></nav>
+      <div>
+        <h3>Contact</h3>
+        <address>
+          <span>19 passage de l’Internationale<br>Bâtiment La Loco, 59800 Lille</span>
+          <span>Sur rendez-vous, du mercredi au vendredi, 10 h – 18 h</span>
+          <a href="mailto:lespetitesfivoises@gmail.com">lespetitesfivoises@gmail.com</a>
+        </address>
+        <div class="reseaux">
+          <a href="https://www.instagram.com/lespetitesfivoises/" aria-label="Instagram des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href="https://www.facebook.com/lespetitesfivoises/" aria-label="Facebook des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bas">
+      <span>© 2026 Les petites Fivoises · Retouche &amp; confection</span>
+      <span><a href="mentions-legales.html">Mentions légales</a> · Création : <a href="https://belletramestudio.com">Belle Trame Studio</a></span>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Réparation &amp; Bonus Réparation · Les petites Fivoises</title>
+<meta name="claude:search" content="Page de service d’un atelier de couture consacrée à la réparation et au Bonus Réparation : explication, macaron Re_fashion et tableaux de prix avec réductions.">
+<meta name="description" content="Réparation de vêtements à Lille Fives avec le Bonus Réparation Re_fashion déduit de votre facture.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Carlito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header" id="header">
+  <div class="wrap header-in">
+    <a class="logo" href="index.html" aria-label="Les petites Fivoises, accueil">
+      <img class="logo-clair" src="img/logo-noir.png" alt="" width="68" height="66">
+      <img class="logo-sombre" src="img/logo-blanc.png" alt="" width="68" height="66">
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <ul><li><a class="lien" href="index.html">Accueil</a></li><li><a class="lien" href="atelier.html">L’atelier</a></li><li class="sous"><button class="lien" aria-expanded="false" aria-haspopup="true" aria-controls="sm-services">Nos services <span class="chevron" aria-hidden="true">▾</span></button><ul class="sous-menu" id="sm-services"><li><a href="retouches.html">Retouches</a></li><li><a href="reparation.html" aria-current="page">Réparation &amp; Bonus Réparation</a></li><li><a href="confection.html">Confection sur mesure</a></li></ul></li><li><a class="lien" href="tarifs.html">Tarifs</a></li><li><a class="lien" href="boutique.html">Boutique</a></li></ul>
+      <a class="btn btn-orange-plein" href="contact.html">Prendre rendez-vous</a>
+      <div class="nav-reseaux">
+        <a href="https://www.facebook.com/lespetitesfivoises/" aria-label="Facebook des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/></svg></a>
+        <a href="https://www.instagram.com/lespetitesfivoises/" aria-label="Instagram des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="hero" aria-label="Photos de l’atelier">
+  <figure><img src="img/jean-zip.jpg" alt="Fermeture éclair neuve posée sur un jean" data-vitesse="-0.06"></figure>
+  <figure><img src="img/atelier.jpg" alt="L’atelier de couture" data-vitesse="0.06"></figure>
+</section>
+<section class="zone-bulles" aria-labelledby="titre">
+  <div class="wrap" style="position:relative">
+    <img class="perso-intro apparait" src="img/perso-frange-noir-plein.png" alt="" aria-hidden="true" width="420" height="356" data-vitesse="-0.06">
+    <div class="bulle intro b-orange queue-hg apparait">
+      <p class="baseline">Nos services</p>
+      <h1 id="titre">Réparer plutôt que jeter</h1>
+      <p class="sous-ligne">L’atelier est réparateur labellisé Re_fashion : le Bonus Réparation est déduit directement de votre facture.</p>
+      <div class="actions" style="justify-content:center"><a class="btn btn-plein" href="https://cal.com/lespetitesfivoises" target="_blank" rel="noopener">Prendre rendez-vous</a></div>
+    </div>
+  </div>
+</section>
+<section class="scinde" aria-label="Le Bonus Réparation, c’est quoi ?"><figure><img src="img/justine-machine.jpg" alt="Justine répare un vêtement à la machine" loading="lazy" data-vitesse="0.05"><img class="perso-coin" src="img/perso-carre-vert-plein.png" alt="" aria-hidden="true" width="420" height="356" data-vitesse="-0.08"></figure><div class="panneau p-vert">
+    <span class="anneau" aria-hidden="true" style="width:180px;height:180px;border-width:30px;right:-70px;top:-70px" data-vitesse="-0.1"></span>
+    <h2 class="apparait">Le Bonus Réparation, c’est quoi ?</h2>
+    <ul class="liste cascade"><li>Une aide qui rend la réparation de vos vêtements moins chère, pour les garder plus longtemps.</li><li>Aucune démarche : l’atelier étant labellisé, la réduction est appliquée directement sur votre facture.</li><li>Pour tout savoir : <a href="https://refashion.fr/bonus-reparation">refashion.fr</a>.</li></ul>
+    
+    <div class="actions"><a class="btn" href="https://refashion.fr/bonus-reparation">En savoir plus</a></div>
+    <div class="infos"><a class="bulle-badge" href="https://refashion.fr/bonus-reparation" style="text-decoration:none"><img src="img/refashion-reparateur-labellise.png" alt="Réparateur labellisé Re_fashion" width="64" height="64" loading="lazy"><span>Réparateur labellisé Re_fashion</span></a></div>
+  </div></section>
+<section class="section" aria-labelledby="t-rep"><div class="wrap">
+  <h2 id="t-rep" class="apparait">Ce que l’on répare</h2>
+  <div class="tarif-bloc apparait"><h3>Fermetures éclair</h3><table class="tarifs-table"><colgroup><col style="width:58%"><col style="width:24%"><col style="width:18%"></colgroup><thead><tr><th scope="col">Prestation</th><th scope="col">Prix</th><th scope="col">Bonus Réparation</th></tr></thead><tbody><tr><td>Zip de moins de 20 cm</td><td class="prix">à partir de 25 €</td><td class="bonus">− 8 €</td></tr><tr><td>Zip de plus de 20 cm</td><td class="prix">à partir de 30 €</td><td class="bonus">− 15 €</td></tr><tr><td>Zip de manteau</td><td class="prix">à partir de 60 €</td><td class="bonus">− 15 €</td></tr></tbody></table></div><div class="tarif-bloc apparait"><h3>Trous, accrocs, déchirures</h3><table class="tarifs-table"><colgroup><col style="width:58%"><col style="width:24%"><col style="width:18%"></colgroup><thead><tr><th scope="col">Prestation</th><th scope="col">Prix</th><th scope="col">Bonus Réparation</th></tr></thead><tbody><tr><td>Entrejambe de jean, coudes, genoux et autres</td><td class="prix">à partir de 15 €</td><td class="bonus">− 7 €</td></tr></tbody></table></div><div class="tarif-bloc apparait"><h3>Coutures défaites</h3><table class="tarifs-table"><colgroup><col style="width:58%"><col style="width:24%"><col style="width:18%"></colgroup><thead><tr><th scope="col">Prestation</th><th scope="col">Prix</th><th scope="col">Bonus Réparation</th></tr></thead><tbody><tr><td>Tout vêtement, doublé ou non</td><td class="prix">à partir de 12 €</td><td class="bonus">− 6 €</td></tr></tbody></table></div><div class="tarif-bloc apparait"><h3>Changements de doublure</h3><table class="tarifs-table"><colgroup><col style="width:58%"><col style="width:24%"><col style="width:18%"></colgroup><thead><tr><th scope="col">Prestation</th><th scope="col">Prix</th><th scope="col">Bonus Réparation</th></tr></thead><tbody><tr><td>Simple ou complexe</td><td class="prix">à partir de 60 €</td><td class="bonus vide">—</td></tr></tbody></table></div>
+  <p class="mention">Bonus Réparation : montant déduit directement de votre facture pour les réparations éligibles (dispositif <a href="https://refashion.fr/bonus-reparation">Re_fashion</a>). Tarifs 2025 donnés à titre indicatif : le prix dépend du vêtement et de la matière, il est confirmé à l’atelier.</p>
+</div></section>
+</main>
+<footer class="footer">
+  <span class="footer-anneau" aria-hidden="true" data-vitesse="-0.08"></span>
+  <div class="wrap">
+    <div class="footer-in">
+      <div class="footer-marque">
+        <a class="footer-logo" href="index.html" aria-label="Les petites Fivoises, accueil"><img src="img/logo-noir.png" alt="" width="160" height="155" loading="lazy"></a>
+        <p>Retouche, réparation et confection sur mesure, à Fives, Lille.</p>
+      </div>
+      <nav aria-label="Plan du site"><h3>Navigation</h3><ul><li><a href="index.html">Accueil</a></li><li><a href="atelier.html">L’atelier</a></li><li><a href="tarifs.html">Tarifs</a></li><li><a href="boutique.html">Boutique</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+      <nav aria-label="Nos services"><h3>Nos services</h3><ul><li><a href="retouches.html">Retouches</a></li><li><a href="reparation.html">Réparation &amp; Bonus Réparation</a></li><li><a href="confection.html">Confection sur mesure</a></li></ul></nav>
+      <div>
+        <h3>Contact</h3>
+        <address>
+          <span>19 passage de l’Internationale<br>Bâtiment La Loco, 59800 Lille</span>
+          <span>Sur rendez-vous, du mercredi au vendredi, 10 h – 18 h</span>
+          <a href="mailto:lespetitesfivoises@gmail.com">lespetitesfivoises@gmail.com</a>
+        </address>
+        <div class="reseaux">
+          <a href="https://www.instagram.com/lespetitesfivoises/" aria-label="Instagram des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href="https://www.facebook.com/lespetitesfivoises/" aria-label="Facebook des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bas">
+      <span>© 2026 Les petites Fivoises · Retouche &amp; confection</span>
+      <span><a href="mentions-legales.html">Mentions légales</a> · Création : <a href="https://belletramestudio.com">Belle Trame Studio</a></span>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
