@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boutique · Les petites Fivoises</title>
+<meta name="claude:search" content="Page boutique d’un atelier de couture : créations pour bébés, enfants et adultes avec leurs prix, carte cadeau et points de vente.">
+<meta name="description" content="Les créations des petites Fivoises : chèches, bavoirs, capes de bain, jupes et carte cadeau, cousus à l’atelier de Fives.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Carlito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header" id="header">
+  <div class="wrap header-in">
+    <a class="logo" href="index.html" aria-label="Les petites Fivoises, accueil">
+      <img class="logo-clair" src="img/logo-noir.png" alt="" width="68" height="66">
+      <img class="logo-sombre" src="img/logo-blanc.png" alt="" width="68" height="66">
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <ul><li><a class="lien" href="index.html">Accueil</a></li><li><a class="lien" href="atelier.html">L’atelier</a></li><li class="sous"><button class="lien" aria-expanded="false" aria-haspopup="true" aria-controls="sm-services">Nos services <span class="chevron" aria-hidden="true">▾</span></button><ul class="sous-menu" id="sm-services"><li><a href="retouches.html">Retouches</a></li><li><a href="reparation.html">Réparation &amp; Bonus Réparation</a></li><li><a href="confection.html">Confection sur mesure</a></li></ul></li><li><a class="lien" href="tarifs.html">Tarifs</a></li><li><a class="lien" href="boutique.html" aria-current="page">Boutique</a></li></ul>
+      <a class="btn btn-orange-plein" href="contact.html">Prendre rendez-vous</a>
+      <div class="nav-reseaux">
+        <a href="https://www.facebook.com/lespetitesfivoises/" aria-label="Facebook des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/></svg></a>
+        <a href="https://www.instagram.com/lespetitesfivoises/" aria-label="Instagram des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="hero" aria-label="Photos de l’atelier">
+  <figure><img src="img/carte-cadeau.jpg" alt="Carte cadeau des petites Fivoises sur une enveloppe kraft" data-vitesse="-0.06"></figure>
+  <figure><img src="img/cape.jpg" alt="Cape confectionnée par l’atelier" data-vitesse="0.06"></figure>
+</section>
+<section class="zone-bulles" aria-labelledby="titre">
+  <div class="wrap" style="position:relative">
+    <img class="perso-intro apparait" src="img/perso-carre-noir-plein.png" alt="" aria-hidden="true" width="420" height="356" data-vitesse="-0.06">
+    <div class="bulle intro b-orange queue-hg apparait">
+      <p class="baseline">La boutique</p>
+      <h1 id="titre">Nos créations, cousues à l’atelier</h1>
+      <p class="sous-ligne">Accessoires et vêtements pour bébés, enfants et adultes. Livraison offerte dès 100 €, ou retrait à l’atelier sur rendez-vous.</p>
+      <div class="actions" style="justify-content:center"><a class="btn btn-plein" href="https://lespetitesfivoises.fr/leshop/">Commander en ligne</a></div>
+    </div>
+  </div>
+</section>
+<section class="section" style="padding-top:24px" aria-label="Nos créations"><div class="wrap">
+  <div class="cartes">
+    <div class="carte apparait"><h3>Bébé</h3><ul class="produits"><li><span>Capes de bain</span><span>45 €</span></li><li><span>Bavoirs triangle</span><span>20 €</span></li><li><span>Bavoirs foulard à pressions</span><span>20 €</span></li><li><span>Couverture chaude en coton</span><span>59 €</span></li></ul></div>
+    <div class="carte apparait"><h3>Enfant</h3><ul class="produits"><li><span>Chèches en double gaze</span><span>25 €</span></li><li><span>Chèche en flanelle de coton</span><span>25 €</span></li></ul><p>Rose, jaune, rouille, prune, vert canard, camel… avec ou sans paillettes.</p></div>
+    <div class="carte apparait"><h3>Adulte</h3><ul class="produits"><li><span>Chèches en double gaze</span><span>40 €</span></li><li><span>Jupe boutonnée Léa</span><span>55 €</span></li><li><span>Jupe boutonnée courte Léa</span><span>49 €</span></li><li><span>Jupes longues fluides</span><span>49 €</span></li></ul></div>
+  </div>
+  <p class="mention">Prix relevés sur la boutique en ligne ; les stocks et les coloris évoluent.</p>
+</div></section>
+<section class="scinde inverse" aria-label="Envie d’offrir ?"><div class="panneau p-moutarde">
+    <span class="anneau" aria-hidden="true" style="width:180px;height:180px;border-width:30px;right:-70px;top:-70px" data-vitesse="-0.1"></span>
+    <h2 class="apparait">Envie d’offrir ?</h2>
+    <ul class="liste cascade"><li>La carte cadeau, de 25 € à 150 €, pour une retouche ou une création.</li><li>Le lot de 3 chouchous, à 15 €.</li><li>En boutique aussi : L’Etiquette à Fives, Le Grand Bassin à Roubaix, Bulle Boutique à Lambersart.</li></ul>
+    
+    <div class="actions"><a class="btn btn-plein" href="https://lespetitesfivoises.fr/leshop/">Voir la boutique en ligne</a></div>
+    
+  </div><figure><img src="img/carte-cadeau.jpg" alt="Carte cadeau des petites Fivoises" loading="lazy" data-vitesse="0.05"><img class="perso-coin" src="img/perso-frange-vert-plein.png" alt="" aria-hidden="true" width="420" height="356" data-vitesse="-0.08"></figure></section>
+</main>
+<footer class="footer">
+  <span class="footer-anneau" aria-hidden="true" data-vitesse="-0.08"></span>
+  <div class="wrap">
+    <div class="footer-in">
+      <div class="footer-marque">
+        <a class="footer-logo" href="index.html" aria-label="Les petites Fivoises, accueil"><img src="img/logo-noir.png" alt="" width="160" height="155" loading="lazy"></a>
+        <p>Retouche, réparation et confection sur mesure, à Fives, Lille.</p>
+      </div>
+      <nav aria-label="Plan du site"><h3>Navigation</h3><ul><li><a href="index.html">Accueil</a></li><li><a href="atelier.html">L’atelier</a></li><li><a href="tarifs.html">Tarifs</a></li><li><a href="boutique.html">Boutique</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+      <nav aria-label="Nos services"><h3>Nos services</h3><ul><li><a href="retouches.html">Retouches</a></li><li><a href="reparation.html">Réparation &amp; Bonus Réparation</a></li><li><a href="confection.html">Confection sur mesure</a></li></ul></nav>
+      <div>
+        <h3>Contact</h3>
+        <address>
+          <span>19 passage de l’Internationale<br>Bâtiment La Loco, 59800 Lille</span>
+          <span>Sur rendez-vous, du mercredi au vendredi, 10 h – 18 h</span>
+          <a href="mailto:lespetitesfivoises@gmail.com">lespetitesfivoises@gmail.com</a>
+        </address>
+        <div class="reseaux">
+          <a href="https://www.instagram.com/lespetitesfivoises/" aria-label="Instagram des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href="https://www.facebook.com/lespetitesfivoises/" aria-label="Facebook des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bas">
+      <span>© 2026 Les petites Fivoises · Retouche &amp; confection</span>
+      <span><a href="mentions-legales.html">Mentions légales</a> · Création : <a href="https://belletramestudio.com">Belle Trame Studio</a></span>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

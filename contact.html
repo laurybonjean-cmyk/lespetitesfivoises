@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prendre rendez-vous · Les petites Fivoises</title>
+<meta name="claude:search" content="Page de contact et de prise de rendez-vous d’un atelier de couture : bulles d’infos pratiques, bouton de réservation et formulaire.">
+<meta name="description" content="Prendre rendez-vous à l’atelier Les petites Fivoises, 19 passage de l’Internationale, Lille Fives.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Carlito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header" id="header">
+  <div class="wrap header-in">
+    <a class="logo" href="index.html" aria-label="Les petites Fivoises, accueil">
+      <img class="logo-clair" src="img/logo-noir.png" alt="" width="68" height="66">
+      <img class="logo-sombre" src="img/logo-blanc.png" alt="" width="68" height="66">
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <ul><li><a class="lien" href="index.html">Accueil</a></li><li><a class="lien" href="atelier.html">L’atelier</a></li><li class="sous"><button class="lien" aria-expanded="false" aria-haspopup="true" aria-controls="sm-services">Nos services <span class="chevron" aria-hidden="true">▾</span></button><ul class="sous-menu" id="sm-services"><li><a href="retouches.html">Retouches</a></li><li><a href="reparation.html">Réparation &amp; Bonus Réparation</a></li><li><a href="confection.html">Confection sur mesure</a></li></ul></li><li><a class="lien" href="tarifs.html">Tarifs</a></li><li><a class="lien" href="boutique.html">Boutique</a></li></ul>
+      <a class="btn btn-orange-plein" href="contact.html" aria-current="page">Prendre rendez-vous</a>
+      <div class="nav-reseaux">
+        <a href="https://www.facebook.com/lespetitesfivoises/" aria-label="Facebook des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/></svg></a>
+        <a href="https://www.instagram.com/lespetitesfivoises/" aria-label="Instagram des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="hero" aria-label="Photos de l’atelier">
+  <figure><img src="img/atelier.jpg" alt="L’atelier de couture" data-vitesse="-0.06"></figure>
+  <figure><img src="img/justine-patron.jpg" alt="Justine à la table de coupe" data-vitesse="0.06"></figure>
+</section>
+<section class="zone-bulles" aria-labelledby="titre">
+  <div class="wrap" style="position:relative">
+    <img class="perso-intro apparait" src="img/perso-carre-noir-plein.png" alt="" aria-hidden="true" width="420" height="356" data-vitesse="-0.06">
+    <div class="bulle intro b-lilas queue-hg apparait">
+      <p class="baseline">Contact</p>
+      <h1 id="titre">On se rencontre à l’atelier ?</h1>
+      <p class="sous-ligne">Retouches, réparations et confection se font sur rendez-vous, du mercredi au vendredi, de 10 h à 18 h.</p>
+      <div class="actions" style="justify-content:center"><a class="btn btn-plein" href="https://cal.com/lespetitesfivoises" target="_blank" rel="noopener">Prendre rendez-vous</a></div>
+    </div>
+  </div>
+</section>
+<section class="section" style="padding-top:24px" aria-labelledby="t-form"><div class="wrap contact-grille">
+  <div class="apparait">
+    <h2 id="t-form">Une question ? Écrivez-nous</h2>
+    <form class="form" data-form novalidate style="margin-top:28px">
+      <div class="rang"><label for="nom">Nom *<input id="nom" name="nom" autocomplete="name" required></label><label for="email">E-mail *<input id="email" name="email" type="email" autocomplete="email" required></label></div>
+      <label for="sujet">Sujet *<select id="sujet" name="sujet" required><option value="">Choisir…</option><option>Retouche</option><option>Réparation et Bonus Réparation</option><option>Confection sur mesure</option><option>Boutique ou carte cadeau</option><option>Autre question</option></select></label>
+      <label for="message">Message *<textarea id="message" name="message" required minlength="10"></textarea></label>
+      <label class="case" for="rgpd"><input id="rgpd" name="rgpd" type="checkbox" required> J’accepte que mes informations soient utilisées pour répondre à ma demande.</label>
+      <div><button class="btn btn-plein" type="submit">Envoyer</button></div>
+      <p class="etat" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+  <div class="bulles">
+    <div class="bulle b-moutarde queue-bg apparait"><h3>L’atelier</h3><p>19 passage de l’Internationale<br>Bâtiment La Loco, 59800 Lille (Fives)</p></div>
+    <div class="bulle b-orange queue-bd apparait"><h3>Sur rendez-vous</h3><p>Du mercredi au vendredi, de 10 h à 18 h.<br>lespetitesfivoises@gmail.com</p></div>
+  </div>
+</div></section>
+</main>
+<footer class="footer">
+  <span class="footer-anneau" aria-hidden="true" data-vitesse="-0.08"></span>
+  <div class="wrap">
+    <div class="footer-in">
+      <div class="footer-marque">
+        <a class="footer-logo" href="index.html" aria-label="Les petites Fivoises, accueil"><img src="img/logo-noir.png" alt="" width="160" height="155" loading="lazy"></a>
+        <p>Retouche, réparation et confection sur mesure, à Fives, Lille.</p>
+      </div>
+      <nav aria-label="Plan du site"><h3>Navigation</h3><ul><li><a href="index.html">Accueil</a></li><li><a href="atelier.html">L’atelier</a></li><li><a href="tarifs.html">Tarifs</a></li><li><a href="boutique.html">Boutique</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+      <nav aria-label="Nos services"><h3>Nos services</h3><ul><li><a href="retouches.html">Retouches</a></li><li><a href="reparation.html">Réparation &amp; Bonus Réparation</a></li><li><a href="confection.html">Confection sur mesure</a></li></ul></nav>
+      <div>
+        <h3>Contact</h3>
+        <address>
+          <span>19 passage de l’Internationale<br>Bâtiment La Loco, 59800 Lille</span>
+          <span>Sur rendez-vous, du mercredi au vendredi, 10 h – 18 h</span>
+          <a href="mailto:lespetitesfivoises@gmail.com">lespetitesfivoises@gmail.com</a>
+        </address>
+        <div class="reseaux">
+          <a href="https://www.instagram.com/lespetitesfivoises/" aria-label="Instagram des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href="https://www.facebook.com/lespetitesfivoises/" aria-label="Facebook des petites Fivoises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bas">
+      <span>© 2026 Les petites Fivoises · Retouche &amp; confection</span>
+      <span><a href="mentions-legales.html">Mentions légales</a> · Création : <a href="https://belletramestudio.com">Belle Trame Studio</a></span>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
